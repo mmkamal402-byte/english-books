@@ -166,6 +166,7 @@ details.scen summary b{font-size:17px}details.scen summary::after{content:'▾ �
 <label class="rt">السرعة <input id="rate" type="range" min="0.6" max="1.2" step="0.1" value="1"> <span id="rv">1</span></label>
 <div class="srow"><button class="tog" id="hide" aria-pressed="false">🙈 إخفاء الإنجليزي</button><button class="tog" id="rep" aria-pressed="false">🔂 كل جملة مرتين</button></div>
 <div class="srow"><span class="fz">حجم الخط <button class="tog" id="fzm" aria-label="تصغير الخط">A−</button><button class="tog" id="fzp" aria-label="تكبير الخط">A+</button></span><button class="tog" id="meb">👤 بياناتي</button></div>
+<div class="srow"><button class="tog" id="bkb">💾 حفظ / استرجاع تقدمي</button></div>
 </div></header>
 <nav class="secs" id="secs"></nav>
 <main><div class="warn" id="warn">تعذّر تشغيل الصوت. اضغط مرة أخرى.</div>
@@ -683,4 +684,55 @@ function route(){const h=location.hash;let m,target=null;
  if(target!=null){const el=document.querySelector(cardSel(cur,target));if(el){el.scrollIntoView({block:'center'});el.classList.add('play');setTimeout(()=>el.classList.remove('play'),2500)}}}
 addEventListener('hashchange',route);route();
 }
-</script></body></html>
+</script><style>
+#bkov{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:9999;display:flex;align-items:flex-end;justify-content:center}
+#bkov[hidden]{display:none}
+#bkbox{background:#fff;color:#1d2433;width:100%;max-width:520px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;padding:18px 16px 26px;font-size:16px;line-height:1.7;direction:rtl;text-align:right}
+#bkbox h3{margin:0 0 6px;font-size:20px}
+#bkbox .bkt{background:#FFF6E5;border-radius:12px;padding:8px 12px;font-size:14px;margin:8px 0}
+#bkbox textarea{width:100%;box-sizing:border-box;height:70px;font-size:12px;direction:ltr;border:1px solid #ccd;border-radius:10px;padding:6px}
+#bkbox .bkr{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+#bkbox .bkr button,#bkbox label.bkf{flex:1 1 30%;min-width:120px;border:0;border-radius:12px;padding:10px 6px;font:inherit;font-weight:800;background:#0C447C;color:#fff;cursor:pointer;text-align:center}
+#bkbox .bkr .alt{background:#EF9F27;color:#412402}
+#bkbox .bkx{background:#eee!important;color:#333!important}
+#bkmsg{font-weight:800;color:#0a7a3d;min-height:1.5em}
+#bkbar{position:fixed;left:8px;right:8px;bottom:8px;z-index:9998;background:#B3261E;color:#fff;border-radius:14px;padding:10px 12px;font-size:14px;font-weight:700;direction:rtl;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+#bkbar button{float:left;background:#fff;color:#B3261E;border:0;border-radius:10px;font-weight:800;padding:2px 10px;margin-right:8px}
+</style>
+<div id="bkov" hidden><div id="bkbox" role="dialog" aria-label="حفظ تقدمي">
+<h3>💾 حفظ تقدمي</h3>
+<div class="bkt">تقدمك (المستوى، الجمل اللي خلصتها، الكلمات الصعبة، المراجعة، بياناتك) محفوظ على <b>الموبايل ده بس</b>. خد نسخة احتياطية كل فترة، واسترجعها لو غيّرت الموبايل أو التقدم اتمسح.</div>
+<div class="bkt">📱 نصيحة للآيفون: افتح الكتاب من <b>سفاري</b> (مش من جوه واتساب أو فيسبوك)، واضغط <b>مشاركة ⬆️ ← إضافة إلى الشاشة الرئيسية</b>، وافتحه دايمًا من الأيقونة.</div>
+<p style="margin:10px 0 2px;font-weight:800">1) خد نسخة من تقدمك</p>
+<div class="bkr"><button id="bkshare">📤 ابعتها لنفسك</button><button id="bkcopy">📋 نسخ الكود</button><button id="bkdl">⬇️ حفظ ملف</button></div>
+<p style="margin:12px 0 2px;font-weight:800">2) استرجع تقدمك</p>
+<textarea id="bkin" placeholder="الصق كود النسخة الاحتياطية هنا"></textarea>
+<div class="bkr"><button class="alt" id="bkres">♻️ استرجاع من الكود</button><label class="bkf alt">📂 من ملف<input id="bkfile" type="file" accept=".txt,text/plain" hidden></label></div>
+<div id="bkmsg"></div>
+<div class="bkr"><button class="bkx" id="bkclose">إغلاق</button></div>
+</div></div>
+<script>
+(function(){
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+const PFX='jb';
+function dump(){const o={};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k&&k.indexOf(PFX)===0)o[k]=localStorage.getItem(k)}}catch(e){}return o}
+function enc(o){return 'JB1:'+btoa(unescape(encodeURIComponent(JSON.stringify({v:1,t:Date.now(),d:o}))))}
+function dec(s){s=(s||'').replace(/\s+/g,'');const m=s.match(/JB1:([A-Za-z0-9+/=]+)/);if(!m)throw 0;const j=JSON.parse(decodeURIComponent(escape(atob(m[1]))));if(!j||typeof j.d!=='object')throw 0;return j.d}
+const $=id=>document.getElementById(id),ov=$('bkov'),msg=t=>{$('bkmsg').textContent=t};
+function fname(){const d=new Date();return 'نسخة-تقدمي-'+d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()+'.txt'}
+window.openBackup=function(){msg('');$('bkin').value='';ov.hidden=false};
+$('bkclose').onclick=()=>{ov.hidden=true};
+ov.addEventListener('click',e=>{if(e.target===ov)ov.hidden=true});
+$('bkcopy').onclick=async()=>{const c=enc(dump());try{await navigator.clipboard.writeText(c);msg('✅ اتنسخ الكود. احفظه في الملاحظات أو ابعته لنفسك.')}catch(e){$('bkin').value=c;$('bkin').select();msg('انسخ الكود اللي ظهر في الخانة.')}};
+$('bkdl').onclick=()=>{const b=new Blob([enc(dump())],{type:'text/plain'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=fname();document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);msg('✅ اتحفظ الملف.')};
+$('bkshare').onclick=async()=>{const c=enc(dump());try{const f=new File([c],fname(),{type:'text/plain'});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'نسخة تقدمي'});msg('✅ تمام.');return}if(navigator.share){await navigator.share({title:'نسخة تقدمي',text:c});msg('✅ تمام.');return}}catch(e){if(e&&e.name==='AbortError')return}$('bkcopy').onclick()};
+function restore(txt){let d;try{d=dec(txt)}catch(e){msg('❌ الكود ده مش صحيح.');return}const ks=Object.keys(d).filter(k=>k.indexOf(PFX)===0);if(!ks.length){msg('❌ النسخة فاضية.');return}if(!confirm('هيتم استبدال تقدمك الحالي بالنسخة دي. تكمل؟'))return;try{ks.forEach(k=>localStorage.setItem(k,String(d[k])))}catch(e){msg('❌ مقدرتش أحفظ. اتأكد إنك مش في التصفح الخاص.');return}msg('✅ رجع تقدمك! ثانية واحدة…');setTimeout(()=>location.reload(),700)}
+$('bkres').onclick=()=>restore($('bkin').value);
+$('bkfile').onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>restore(r.result);r.readAsText(f);e.target.value=''};
+const b=document.getElementById('bkb');if(b)b.onclick=window.openBackup;
+// تحذير لو الكتاب مفتوح من جوه تطبيق (فيسبوك/انستجرام/تليجرام…)
+const ua=navigator.userAgent||'';
+if(/FBAN|FBAV|FB_IAB|Instagram|Line\/|Telegram|Snapchat|TikTok|musical_ly|BytedanceWebview/i.test(ua)){const x=document.createElement('div');x.id='bkbar';x.innerHTML='<button aria-label="إغلاق">✕</button>⚠️ إنت فاتح الكتاب من جوه تطبيق، وتقدمك ممكن يضيع. افتحه في سفاري أو كروم من زرار القائمة (⋯).';document.body.appendChild(x);x.querySelector('button').onclick=()=>x.remove()}
+})();
+</script>
+</body></html>
