@@ -1,0 +1,128 @@
+[
+{
+"id": "w1-forty",
+"v": 11,
+"heard": "40",
+"score": 0.0
+},
+{
+"id": "w2-fish",
+"v": 11,
+"heard": "version",
+"score": 0.182
+},
+{
+"id": "w2-juice",
+"v": 11,
+"heard": "Jews",
+"score": 0.444
+},
+{
+"id": "w5-half past",
+"v": 11,
+"heard": "You have passed.",
+"score": 0.0
+},
+{
+"id": "w9-fit",
+"v": 11,
+"heard": "vid",
+"score": 0.333
+},
+{
+"id": "w13-the data",
+"v": 11,
+"heard": "The day era.",
+"score": 0.4
+},
+{
+"id": "w15-Some of",
+"v": 11,
+"heard": "Some of you.",
+"score": 0.8
+},
+{
+"id": "w18-juice",
+"v": 11,
+"heard": "Jews",
+"score": 0.444
+},
+{
+"id": "w24-It's",
+"v": 11,
+"heard": "Lit.",
+"score": 0.571
+},
+{
+"id": "w29-furnished",
+"v": 11,
+"heard": "Varnished.",
+"score": 0.778
+},
+{
+"id": "w33-I am writing to",
+"v": 11,
+"heard": "I am rioting too.",
+"score": 0.5
+},
+{
+"id": "w5-It is",
+"v": 11,
+"heard": "Where is?",
+"score": 0.5
+},
+{
+"id": "w6-Wear",
+"v": 11,
+"heard": "Where?",
+"score": 0.667
+},
+{
+"id": "w9-early",
+"v": 11,
+"heard": "Burly.",
+"score": 0.6
+},
+{
+"id": "w30-a loan",
+"v": 11,
+"heard": "Alone.",
+"score": 0.0
+},
+{
+"id": "w37-when the shipment",
+"v": 11,
+"heard": "when the ship meant.",
+"score": 0.571
+},
+{
+"id": "w13-Any",
+"v": 11,
+"heard": "Annie.",
+"score": 0.5
+},
+{
+"id": "w16-took",
+"v": 13,
+"heard": "Ain't talking.",
+"score": 0.0
+},
+{
+"id": "w19-week",
+"v": 13,
+"heard": "Weika.",
+"score": 0.667
+},
+{
+"id": "w22-meet",
+"v": 13,
+"heard": "A meter.",
+"score": 0.0
+},
+{
+"id": "w24-is hotter",
+"v": 13,
+"heard": "It is harder.",
+"score": 0.4
+}
+]
