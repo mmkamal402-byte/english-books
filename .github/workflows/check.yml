@@ -15,10 +15,9 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: pip install faster-whisper==1.2.1
-      - run: python check.py base.en
-      - run: python check.py medium.en bad-base.en.json
+      - run: python check2.py
       - name: Publish report
         run: |
-          mkdir -p /tmp/r && cp result-*.json bad-*.json /tmp/r/ && cd /tmp/r
+          mkdir -p /tmp/r && cp result-*.json /tmp/r/ && cd /tmp/r
           git init -q -b audio-report && git config user.name gha && git config user.email gha@users.noreply.github.com
           git add -A && git commit -qm report && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" audio-report
