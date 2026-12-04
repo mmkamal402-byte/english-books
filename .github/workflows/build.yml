@@ -1,0 +1,42 @@
+name: Build Android app
+on:
+  push:
+    branches: [android]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: site
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14.3'
+      - name: Prepare book assets
+        run: python3 tools/prepare.py site app/src/main/assets/www
+      - name: Build AAB + APK
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+          VERSION_NAME: 1.0.${{ github.run_number }}
+        run: gradle --no-daemon :app:bundleRelease :app:assembleRelease
+      - name: Publish build outputs to android-build branch
+        run: |
+          mkdir -p /tmp/out
+          cp app/build/outputs/bundle/release/app-release.aab /tmp/out/
+          cp app/build/outputs/apk/release/app-release-unsigned.apk /tmp/out/
+          echo "run=${{ github.run_number }} sha=${{ github.sha }}" > /tmp/out/BUILD.txt
+          cd /tmp/out
+          git init -q -b android-build
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A && git commit -qm "build ${{ github.run_number }}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" android-build
