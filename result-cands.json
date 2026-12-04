@@ -1,0 +1,6614 @@
+[
+{
+"id": "s1-4",
+"v": 0,
+"heard": "My name is Mohamad.",
+"score": 0.75
+},
+{
+"id": "s1-4",
+"v": 1,
+"heard": "My name is Mohamad.",
+"score": 0.75
+},
+{
+"id": "w1-is Mohamed",
+"v": 0,
+"heard": "is Mohammed.",
+"score": 0.5
+},
+{
+"id": "w1-is Mohamed",
+"v": 1,
+"heard": "is Mohammed.",
+"score": 0.5
+},
+{
+"id": "w1-is Mohamed",
+"v": 2,
+"heard": "is Mohammed.",
+"score": 0.5
+},
+{
+"id": "w1-is Mohamed",
+"v": 3,
+"heard": "is Mohammed.",
+"score": 0.5
+},
+{
+"id": "w1-do",
+"v": 0,
+"heard": "Do.",
+"score": 1.0
+},
+{
+"id": "w1-do",
+"v": 1,
+"heard": "Do.",
+"score": 1.0
+},
+{
+"id": "w1-do",
+"v": 2,
+"heard": "ado.",
+"score": 0.8
+},
+{
+"id": "w1-do",
+"v": 3,
+"heard": "Do.",
+"score": 1.0
+},
+{
+"id": "w1-forty",
+"v": 0,
+"heard": "Affordy.",
+"score": 0.667
+},
+{
+"id": "w1-forty",
+"v": 1,
+"heard": "authority.",
+"score": 0.571
+},
+{
+"id": "w1-forty",
+"v": 2,
+"heard": "authority.",
+"score": 0.571
+},
+{
+"id": "w1-forty",
+"v": 3,
+"heard": "40",
+"score": 0.0
+},
+{
+"id": "w1-Have",
+"v": 0,
+"heard": "You have.",
+"score": 0.667
+},
+{
+"id": "w1-Have",
+"v": 1,
+"heard": "You have.",
+"score": 0.667
+},
+{
+"id": "w1-Have",
+"v": 2,
+"heard": "You have.",
+"score": 0.667
+},
+{
+"id": "w1-Have",
+"v": 3,
+"heard": "Have.",
+"score": 1.0
+},
+{
+"id": "w1-a nice",
+"v": 0,
+"heard": "Nice",
+"score": 0.667
+},
+{
+"id": "w1-a nice",
+"v": 1,
+"heard": "Nice",
+"score": 0.667
+},
+{
+"id": "w1-a nice",
+"v": 2,
+"heard": "Nice",
+"score": 0.667
+},
+{
+"id": "w1-a nice",
+"v": 3,
+"heard": "Oh nice.",
+"score": 0.5
+},
+{
+"id": "w1-day",
+"v": 0,
+"heard": "Day",
+"score": 1.0
+},
+{
+"id": "w1-day",
+"v": 1,
+"heard": "Day",
+"score": 1.0
+},
+{
+"id": "w1-day",
+"v": 2,
+"heard": "Day",
+"score": 1.0
+},
+{
+"id": "w1-day",
+"v": 3,
+"heard": "They",
+"score": 0.286
+},
+{
+"id": "w1-Ali",
+"v": 0,
+"heard": "Ollie!",
+"score": 0.5
+},
+{
+"id": "w1-Ali",
+"v": 1,
+"heard": "Molly",
+"score": 0.25
+},
+{
+"id": "w1-Ali",
+"v": 2,
+"heard": "Molly",
+"score": 0.25
+},
+{
+"id": "w1-Ali",
+"v": 3,
+"heard": "Molly",
+"score": 0.25
+},
+{
+"id": "w2-tea",
+"v": 0,
+"heard": "I'll see you.",
+"score": 0.0
+},
+{
+"id": "w2-tea",
+"v": 1,
+"heard": "I'll see you.",
+"score": 0.0
+},
+{
+"id": "w2-tea",
+"v": 2,
+"heard": "I'll tell you.",
+"score": 0.0
+},
+{
+"id": "w2-tea",
+"v": 3,
+"heard": "T",
+"score": 0.5
+},
+{
+"id": "w2-fish",
+"v": 0,
+"heard": "Where is she?",
+"score": 0.0
+},
+{
+"id": "w2-fish",
+"v": 1,
+"heard": "Where's she?",
+"score": 0.0
+},
+{
+"id": "w2-fish",
+"v": 2,
+"heard": "Au revoir, chéu.",
+"score": 0.0
+},
+{
+"id": "w2-fish",
+"v": 3,
+"heard": "Versio.",
+"score": 0.2
+},
+{
+"id": "w2-at two",
+"v": 0,
+"heard": "Add two.",
+"score": 0.5
+},
+{
+"id": "w2-at two",
+"v": 1,
+"heard": "Add two.",
+"score": 0.5
+},
+{
+"id": "w2-at two",
+"v": 2,
+"heard": "Add two.",
+"score": 0.5
+},
+{
+"id": "w2-at two",
+"v": 3,
+"heard": "Add two.",
+"score": 0.5
+},
+{
+"id": "w2-eat",
+"v": 0,
+"heard": "or yeet",
+"score": 0.0
+},
+{
+"id": "w2-eat",
+"v": 1,
+"heard": "or eat.",
+"score": 0.667
+},
+{
+"id": "w2-eat",
+"v": 2,
+"heard": "Oh neat.",
+"score": 0.0
+},
+{
+"id": "w2-eat",
+"v": 3,
+"heard": "Leet",
+"score": 0.571
+},
+{
+"id": "w2-meat",
+"v": 0,
+"heard": "A meat.",
+"score": 0.667
+},
+{
+"id": "w2-meat",
+"v": 1,
+"heard": "Meat.",
+"score": 1.0
+},
+{
+"id": "w2-meat",
+"v": 2,
+"heard": "Meat.",
+"score": 1.0
+},
+{
+"id": "w2-meat",
+"v": 3,
+"heard": "Meat.",
+"score": 1.0
+},
+{
+"id": "w2-Add",
+"v": 0,
+"heard": "YAD",
+"score": 0.667
+},
+{
+"id": "w2-Add",
+"v": 1,
+"heard": "YAD",
+"score": 0.667
+},
+{
+"id": "w2-Add",
+"v": 2,
+"heard": "YAD",
+"score": 0.667
+},
+{
+"id": "w2-Add",
+"v": 3,
+"heard": "Lad.",
+"score": 0.667
+},
+{
+"id": "w2-see",
+"v": 0,
+"heard": "I see.",
+"score": 0.667
+},
+{
+"id": "w2-see",
+"v": 1,
+"heard": "I see.",
+"score": 0.667
+},
+{
+"id": "w2-see",
+"v": 2,
+"heard": "I see.",
+"score": 0.667
+},
+{
+"id": "w2-see",
+"v": 3,
+"heard": "I see.",
+"score": 0.667
+},
+{
+"id": "w2-juice",
+"v": 0,
+"heard": "Jews",
+"score": 0.444
+},
+{
+"id": "w2-juice",
+"v": 1,
+"heard": "Jews",
+"score": 0.444
+},
+{
+"id": "w2-juice",
+"v": 2,
+"heard": "and Jews.",
+"score": 0.0
+},
+{
+"id": "w2-juice",
+"v": 3,
+"heard": "Jews.",
+"score": 0.444
+},
+{
+"id": "w2-spicy",
+"v": 0,
+"heard": "Spicy",
+"score": 1.0
+},
+{
+"id": "w2-spicy",
+"v": 1,
+"heard": "A spicy.",
+"score": 0.667
+},
+{
+"id": "w2-spicy",
+"v": 2,
+"heard": "A SPICY",
+"score": 0.667
+},
+{
+"id": "w2-spicy",
+"v": 3,
+"heard": "Spicy.",
+"score": 1.0
+},
+{
+"id": "w2-food",
+"v": 0,
+"heard": "FOOD",
+"score": 1.0
+},
+{
+"id": "w2-food",
+"v": 1,
+"heard": "The food.",
+"score": 0.667
+},
+{
+"id": "w2-food",
+"v": 2,
+"heard": "Food.",
+"score": 1.0
+},
+{
+"id": "w2-food",
+"v": 3,
+"heard": "FOOD",
+"score": 1.0
+},
+{
+"id": "s3-20",
+"v": 0,
+"heard": "I sleep at 11.",
+"score": 0.75
+},
+{
+"id": "s3-20",
+"v": 1,
+"heard": "I sleep at 11.",
+"score": 0.75
+},
+{
+"id": "w3-two",
+"v": 0,
+"heard": "It's who?",
+"score": 0.0
+},
+{
+"id": "w3-two",
+"v": 1,
+"heard": "too.",
+"score": 0.667
+},
+{
+"id": "w3-two",
+"v": 2,
+"heard": "A two.",
+"score": 0.667
+},
+{
+"id": "w3-two",
+"v": 3,
+"heard": "2",
+"score": 1.0
+},
+{
+"id": "w3-cooks",
+"v": 0,
+"heard": "and corks.",
+"score": 0.0
+},
+{
+"id": "w3-cooks",
+"v": 1,
+"heard": "And cocks.",
+"score": 0.0
+},
+{
+"id": "w3-cooks",
+"v": 2,
+"heard": "and cooks.",
+"score": 0.667
+},
+{
+"id": "w3-cooks",
+"v": 3,
+"heard": "GUGS",
+"score": 0.222
+},
+{
+"id": "w3-house",
+"v": 0,
+"heard": "A house.",
+"score": 0.667
+},
+{
+"id": "w3-house",
+"v": 1,
+"heard": "A house.",
+"score": 0.667
+},
+{
+"id": "w3-house",
+"v": 2,
+"heard": "Your house.",
+"score": 0.667
+},
+{
+"id": "w3-house",
+"v": 3,
+"heard": "House.",
+"score": 1.0
+},
+{
+"id": "w3-goes",
+"v": 0,
+"heard": "Goes.",
+"score": 1.0
+},
+{
+"id": "w3-goes",
+"v": 1,
+"heard": "It goes.",
+"score": 0.667
+},
+{
+"id": "w3-goes",
+"v": 2,
+"heard": "It goes.",
+"score": 0.667
+},
+{
+"id": "w3-goes",
+"v": 3,
+"heard": "goes.",
+"score": 1.0
+},
+{
+"id": "w3-son",
+"v": 0,
+"heard": "Islam",
+"score": 0.25
+},
+{
+"id": "w3-son",
+"v": 1,
+"heard": "Islan",
+"score": 0.5
+},
+{
+"id": "w3-son",
+"v": 2,
+"heard": "A sun.",
+"score": 0.0
+},
+{
+"id": "w3-son",
+"v": 3,
+"heard": "SON",
+"score": 1.0
+},
+{
+"id": "w3-apartment",
+"v": 0,
+"heard": "The apartment.",
+"score": 0.667
+},
+{
+"id": "w3-apartment",
+"v": 1,
+"heard": "The Apartment",
+"score": 0.667
+},
+{
+"id": "w3-apartment",
+"v": 2,
+"heard": "The Apartment",
+"score": 0.667
+},
+{
+"id": "w3-apartment",
+"v": 3,
+"heard": "APARTMENT",
+"score": 1.0
+},
+{
+"id": "w4-at eight",
+"v": 0,
+"heard": "I'll add 8.",
+"score": 0.4
+},
+{
+"id": "w4-at eight",
+"v": 1,
+"heard": "I'll add 8.",
+"score": 0.4
+},
+{
+"id": "w4-at eight",
+"v": 2,
+"heard": "I'll add eight.",
+"score": 0.4
+},
+{
+"id": "w4-at eight",
+"v": 3,
+"heard": "I had eight.",
+"score": 0.4
+},
+{
+"id": "w4-work",
+"v": 0,
+"heard": "work",
+"score": 1.0
+},
+{
+"id": "w4-work",
+"v": 1,
+"heard": "work.",
+"score": 1.0
+},
+{
+"id": "w4-work",
+"v": 2,
+"heard": "work",
+"score": 1.0
+},
+{
+"id": "w4-work",
+"v": 3,
+"heard": "work.",
+"score": 1.0
+},
+{
+"id": "w4-at one",
+"v": 0,
+"heard": "That won.",
+"score": 0.0
+},
+{
+"id": "w4-at one",
+"v": 1,
+"heard": "That won.",
+"score": 0.0
+},
+{
+"id": "w4-at one",
+"v": 2,
+"heard": "Jat won.",
+"score": 0.0
+},
+{
+"id": "w4-at one",
+"v": 3,
+"heard": "at one.",
+"score": 1.0
+},
+{
+"id": "w4-break",
+"v": 0,
+"heard": "A break.",
+"score": 0.667
+},
+{
+"id": "w4-break",
+"v": 1,
+"heard": "Break",
+"score": 1.0
+},
+{
+"id": "w4-break",
+"v": 2,
+"heard": "A break.",
+"score": 0.667
+},
+{
+"id": "w4-break",
+"v": 3,
+"heard": "Break",
+"score": 1.0
+},
+{
+"id": "w4-a book",
+"v": 0,
+"heard": "A book.",
+"score": 1.0
+},
+{
+"id": "w4-a book",
+"v": 1,
+"heard": "A book.",
+"score": 1.0
+},
+{
+"id": "w4-a book",
+"v": 2,
+"heard": "A book.",
+"score": 1.0
+},
+{
+"id": "w4-a book",
+"v": 3,
+"heard": "A book.",
+"score": 1.0
+},
+{
+"id": "w4-to bed",
+"v": 0,
+"heard": "Too bad.",
+"score": 0.0
+},
+{
+"id": "w4-to bed",
+"v": 1,
+"heard": "Too bad.",
+"score": 0.0
+},
+{
+"id": "w4-to bed",
+"v": 2,
+"heard": "Too bad.",
+"score": 0.0
+},
+{
+"id": "w4-to bed",
+"v": 3,
+"heard": "So bad.",
+"score": 0.0
+},
+{
+"id": "w4-early",
+"v": 0,
+"heard": "Burly.",
+"score": 0.6
+},
+{
+"id": "w4-early",
+"v": 1,
+"heard": "Burly.",
+"score": 0.6
+},
+{
+"id": "w4-early",
+"v": 2,
+"heard": "Burly.",
+"score": 0.6
+},
+{
+"id": "w4-early",
+"v": 3,
+"heard": "Burly",
+"score": 0.6
+},
+{
+"id": "w4-drink",
+"v": 0,
+"heard": "drink",
+"score": 1.0
+},
+{
+"id": "w4-drink",
+"v": 1,
+"heard": "drink",
+"score": 1.0
+},
+{
+"id": "w4-drink",
+"v": 2,
+"heard": "A drink.",
+"score": 0.667
+},
+{
+"id": "w4-drink",
+"v": 3,
+"heard": "Drink",
+"score": 1.0
+},
+{
+"id": "w4-I practise",
+"v": 0,
+"heard": "I practice.",
+"score": 0.5
+},
+{
+"id": "w4-I practise",
+"v": 1,
+"heard": "I practice.",
+"score": 0.5
+},
+{
+"id": "w4-I practise",
+"v": 2,
+"heard": "I practice.",
+"score": 0.5
+},
+{
+"id": "w4-I practise",
+"v": 3,
+"heard": "I practice.",
+"score": 0.5
+},
+{
+"id": "w5-It is",
+"v": 0,
+"heard": "We are is.",
+"score": 0.4
+},
+{
+"id": "w5-It is",
+"v": 1,
+"heard": "We are is.",
+"score": 0.4
+},
+{
+"id": "w5-It is",
+"v": 2,
+"heard": "Where is?",
+"score": 0.5
+},
+{
+"id": "w5-It is",
+"v": 3,
+"heard": "Here is.",
+"score": 0.5
+},
+{
+"id": "w5-half past",
+"v": 0,
+"heard": "You have passed.",
+"score": 0.0
+},
+{
+"id": "w5-half past",
+"v": 1,
+"heard": "You have passed.",
+"score": 0.0
+},
+{
+"id": "w5-half past",
+"v": 2,
+"heard": "You have passed.",
+"score": 0.0
+},
+{
+"id": "w5-half past",
+"v": 3,
+"heard": "You have passed.",
+"score": 0.0
+},
+{
+"id": "w5-four",
+"v": 0,
+"heard": "Before",
+"score": 0.6
+},
+{
+"id": "w5-four",
+"v": 1,
+"heard": "Before",
+"score": 0.6
+},
+{
+"id": "w5-four",
+"v": 2,
+"heard": "before",
+"score": 0.6
+},
+{
+"id": "w5-four",
+"v": 3,
+"heard": "4.",
+"score": 1.0
+},
+{
+"id": "w5-minutes",
+"v": 0,
+"heard": "minutes.",
+"score": 1.0
+},
+{
+"id": "w5-minutes",
+"v": 1,
+"heard": "minutes.",
+"score": 1.0
+},
+{
+"id": "w5-minutes",
+"v": 2,
+"heard": "minutes.",
+"score": 1.0
+},
+{
+"id": "w5-minutes",
+"v": 3,
+"heard": "minutes",
+"score": 1.0
+},
+{
+"id": "w5-today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w5-today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w5-today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w5-today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w5-closes",
+"v": 0,
+"heard": "It closes.",
+"score": 0.667
+},
+{
+"id": "w5-closes",
+"v": 1,
+"heard": "and closes.",
+"score": 0.667
+},
+{
+"id": "w5-closes",
+"v": 2,
+"heard": "It closes.",
+"score": 0.667
+},
+{
+"id": "w5-closes",
+"v": 3,
+"heard": "It closes.",
+"score": 0.667
+},
+{
+"id": "w5-Today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w5-Today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w5-Today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w5-Today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w5-on time",
+"v": 0,
+"heard": "Long time.",
+"score": 0.5
+},
+{
+"id": "w5-on time",
+"v": 1,
+"heard": "long time",
+"score": 0.5
+},
+{
+"id": "w5-on time",
+"v": 2,
+"heard": "Long time.",
+"score": 0.5
+},
+{
+"id": "w5-on time",
+"v": 3,
+"heard": "on time.",
+"score": 1.0
+},
+{
+"id": "w5-an hour",
+"v": 0,
+"heard": "in hours.",
+"score": 0.0
+},
+{
+"id": "w5-an hour",
+"v": 1,
+"heard": "in hours.",
+"score": 0.0
+},
+{
+"id": "w5-an hour",
+"v": 2,
+"heard": "ten hour",
+"score": 0.5
+},
+{
+"id": "w5-an hour",
+"v": 3,
+"heard": "an hour.",
+"score": 1.0
+},
+{
+"id": "w6-today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w6-today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w6-today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w6-today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w6-It is",
+"v": 0,
+"heard": "We are is.",
+"score": 0.4
+},
+{
+"id": "w6-It is",
+"v": 1,
+"heard": "We are is.",
+"score": 0.4
+},
+{
+"id": "w6-It is",
+"v": 2,
+"heard": "Where is?",
+"score": 0.5
+},
+{
+"id": "w6-It is",
+"v": 3,
+"heard": "Here is.",
+"score": 0.5
+},
+{
+"id": "w6-Summer",
+"v": 0,
+"heard": "A summer.",
+"score": 0.667
+},
+{
+"id": "w6-Summer",
+"v": 1,
+"heard": "Summer",
+"score": 1.0
+},
+{
+"id": "w6-Summer",
+"v": 2,
+"heard": "Summer",
+"score": 1.0
+},
+{
+"id": "w6-Summer",
+"v": 3,
+"heard": "SUMMER",
+"score": 1.0
+},
+{
+"id": "w6-Take",
+"v": 0,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w6-Take",
+"v": 1,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w6-Take",
+"v": 2,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w6-Take",
+"v": 3,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w6-an umbrella",
+"v": 0,
+"heard": "Ten Umbrella",
+"score": 0.5
+},
+{
+"id": "w6-an umbrella",
+"v": 1,
+"heard": "See an umbrella.",
+"score": 0.8
+},
+{
+"id": "w6-an umbrella",
+"v": 2,
+"heard": "It's an umbrella.",
+"score": 0.8
+},
+{
+"id": "w6-an umbrella",
+"v": 3,
+"heard": "an umbrella.",
+"score": 1.0
+},
+{
+"id": "w6-Wear",
+"v": 0,
+"heard": "Where?",
+"score": 0.667
+},
+{
+"id": "w6-Wear",
+"v": 1,
+"heard": "Where?",
+"score": 0.667
+},
+{
+"id": "w6-Wear",
+"v": 2,
+"heard": "Where?",
+"score": 0.667
+},
+{
+"id": "w6-Wear",
+"v": 3,
+"heard": "Where?",
+"score": 0.667
+},
+{
+"id": "w6-storm",
+"v": 0,
+"heard": "A storm.",
+"score": 0.667
+},
+{
+"id": "w6-storm",
+"v": 1,
+"heard": "A storm.",
+"score": 0.667
+},
+{
+"id": "w6-storm",
+"v": 2,
+"heard": "A storm.",
+"score": 0.667
+},
+{
+"id": "w6-storm",
+"v": 3,
+"heard": "Storm",
+"score": 1.0
+},
+{
+"id": "w6-is fifty",
+"v": 0,
+"heard": "Liz 15",
+"score": 0.0
+},
+{
+"id": "w6-is fifty",
+"v": 1,
+"heard": "is fifteen.",
+"score": 0.5
+},
+{
+"id": "w6-is fifty",
+"v": 2,
+"heard": "Liz FIFTEEN",
+"score": 0.0
+},
+{
+"id": "w6-is fifty",
+"v": 3,
+"heard": "is fifteen.",
+"score": 0.5
+},
+{
+"id": "w6-degrees",
+"v": 0,
+"heard": "DEGREES",
+"score": 1.0
+},
+{
+"id": "w6-degrees",
+"v": 1,
+"heard": "Degrees.",
+"score": 1.0
+},
+{
+"id": "w6-degrees",
+"v": 2,
+"heard": "DEGREES",
+"score": 1.0
+},
+{
+"id": "w6-degrees",
+"v": 3,
+"heard": "degrees.",
+"score": 1.0
+},
+{
+"id": "w6-humid",
+"v": 0,
+"heard": "or humid.",
+"score": 0.667
+},
+{
+"id": "w6-humid",
+"v": 1,
+"heard": "or humid.",
+"score": 0.667
+},
+{
+"id": "w6-humid",
+"v": 2,
+"heard": "or humid.",
+"score": 0.667
+},
+{
+"id": "w6-humid",
+"v": 3,
+"heard": "Humid.",
+"score": 1.0
+},
+{
+"id": "w6-Spring",
+"v": 0,
+"heard": "A spring.",
+"score": 0.667
+},
+{
+"id": "w6-Spring",
+"v": 1,
+"heard": "A spring.",
+"score": 0.667
+},
+{
+"id": "w6-Spring",
+"v": 2,
+"heard": "A spring.",
+"score": 0.667
+},
+{
+"id": "w6-Spring",
+"v": 3,
+"heard": "Spring",
+"score": 1.0
+},
+{
+"id": "w6-season",
+"v": 0,
+"heard": "a season.",
+"score": 0.667
+},
+{
+"id": "w6-season",
+"v": 1,
+"heard": "A season.",
+"score": 0.667
+},
+{
+"id": "w6-season",
+"v": 2,
+"heard": "A SEASON",
+"score": 0.667
+},
+{
+"id": "w6-season",
+"v": 3,
+"heard": "A season.",
+"score": 0.667
+},
+{
+"id": "w6-cold",
+"v": 0,
+"heard": "A cold.",
+"score": 0.667
+},
+{
+"id": "w6-cold",
+"v": 1,
+"heard": "A cold.",
+"score": 0.667
+},
+{
+"id": "w6-cold",
+"v": 2,
+"heard": "Be cold.",
+"score": 0.667
+},
+{
+"id": "w6-cold",
+"v": 3,
+"heard": "Cold",
+"score": 1.0
+},
+{
+"id": "w6-It is getting",
+"v": 0,
+"heard": "There is gathering.",
+"score": 0.333
+},
+{
+"id": "w6-It is getting",
+"v": 1,
+"heard": "There is gathering.",
+"score": 0.333
+},
+{
+"id": "w6-It is getting",
+"v": 2,
+"heard": "There is gathering.",
+"score": 0.333
+},
+{
+"id": "w6-It is getting",
+"v": 3,
+"heard": "Air is getting.",
+"score": 0.667
+},
+{
+"id": "w7-size",
+"v": 0,
+"heard": "The size.",
+"score": 0.667
+},
+{
+"id": "w7-size",
+"v": 1,
+"heard": "It's eyes.",
+"score": 0.0
+},
+{
+"id": "w7-size",
+"v": 2,
+"heard": "The size.",
+"score": 0.667
+},
+{
+"id": "w7-size",
+"v": 3,
+"heard": "The size.",
+"score": 0.667
+},
+{
+"id": "w7-in cash",
+"v": 0,
+"heard": "Lincash",
+"score": 0.0
+},
+{
+"id": "w7-in cash",
+"v": 1,
+"heard": "Lincash",
+"score": 0.0
+},
+{
+"id": "w7-in cash",
+"v": 2,
+"heard": "Lincash",
+"score": 0.0
+},
+{
+"id": "w7-in cash",
+"v": 3,
+"heard": "in cash.",
+"score": 1.0
+},
+{
+"id": "w7-new",
+"v": 0,
+"heard": "N O O",
+"score": 0.0
+},
+{
+"id": "w7-new",
+"v": 1,
+"heard": "in new",
+"score": 0.667
+},
+{
+"id": "w7-new",
+"v": 2,
+"heard": "a new",
+"score": 0.667
+},
+{
+"id": "w7-new",
+"v": 3,
+"heard": "New",
+"score": 1.0
+},
+{
+"id": "w7-shoes",
+"v": 0,
+"heard": "shoes",
+"score": 1.0
+},
+{
+"id": "w7-shoes",
+"v": 1,
+"heard": "shoes",
+"score": 1.0
+},
+{
+"id": "w7-shoes",
+"v": 2,
+"heard": "shoes",
+"score": 1.0
+},
+{
+"id": "w7-shoes",
+"v": 3,
+"heard": "Shoes.",
+"score": 1.0
+},
+{
+"id": "w7-today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w7-today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w7-today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w7-today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w7-a bag",
+"v": 0,
+"heard": "LeBag",
+"score": 0.0
+},
+{
+"id": "w7-a bag",
+"v": 1,
+"heard": "LeBag",
+"score": 0.0
+},
+{
+"id": "w7-a bag",
+"v": 2,
+"heard": "LeBag",
+"score": 0.0
+},
+{
+"id": "w7-a bag",
+"v": 3,
+"heard": "A bag.",
+"score": 1.0
+},
+{
+"id": "w7-a sale",
+"v": 0,
+"heard": "I sail.",
+"score": 0.0
+},
+{
+"id": "w7-a sale",
+"v": 1,
+"heard": "I steal.",
+"score": 0.0
+},
+{
+"id": "w7-a sale",
+"v": 2,
+"heard": "I steal.",
+"score": 0.0
+},
+{
+"id": "w7-a sale",
+"v": 3,
+"heard": "I sail.",
+"score": 0.0
+},
+{
+"id": "w7-a good",
+"v": 0,
+"heard": "Yeah, good.",
+"score": 0.5
+},
+{
+"id": "w7-a good",
+"v": 1,
+"heard": "You're good.",
+"score": 0.5
+},
+{
+"id": "w7-a good",
+"v": 2,
+"heard": "are good.",
+"score": 0.5
+},
+{
+"id": "w7-a good",
+"v": 3,
+"heard": "are good.",
+"score": 0.5
+},
+{
+"id": "w7-deal",
+"v": 0,
+"heard": "A deal.",
+"score": 0.667
+},
+{
+"id": "w7-deal",
+"v": 1,
+"heard": "Deal.",
+"score": 1.0
+},
+{
+"id": "w7-deal",
+"v": 2,
+"heard": "Deal.",
+"score": 1.0
+},
+{
+"id": "w7-deal",
+"v": 3,
+"heard": "Deal.",
+"score": 1.0
+},
+{
+"id": "w7-phone",
+"v": 0,
+"heard": "Yvonne",
+"score": 0.545
+},
+{
+"id": "w7-phone",
+"v": 1,
+"heard": "Yvonne",
+"score": 0.545
+},
+{
+"id": "w7-phone",
+"v": 2,
+"heard": "Your phone.",
+"score": 0.667
+},
+{
+"id": "w7-phone",
+"v": 3,
+"heard": "Phone",
+"score": 1.0
+},
+{
+"id": "s8-8",
+"v": 0,
+"heard": "It takes 20 minutes.",
+"score": 0.75
+},
+{
+"id": "s8-8",
+"v": 1,
+"heard": "It takes 20 minutes.",
+"score": 0.75
+},
+{
+"id": "s8-17",
+"v": 0,
+"heard": "Fasten your seat belt.",
+"score": 0.571
+},
+{
+"id": "s8-17",
+"v": 1,
+"heard": "Fasten your seat belt.",
+"score": 0.571
+},
+{
+"id": "w8-Turn",
+"v": 0,
+"heard": "ETERN",
+"score": 0.667
+},
+{
+"id": "w8-Turn",
+"v": 1,
+"heard": "Etern",
+"score": 0.667
+},
+{
+"id": "w8-Turn",
+"v": 2,
+"heard": "ETERN",
+"score": 0.667
+},
+{
+"id": "w8-Turn",
+"v": 3,
+"heard": "TURN",
+"score": 1.0
+},
+{
+"id": "w8-straight",
+"v": 0,
+"heard": "Astride",
+"score": 0.533
+},
+{
+"id": "w8-straight",
+"v": 1,
+"heard": "Astrayed.",
+"score": 0.5
+},
+{
+"id": "w8-straight",
+"v": 2,
+"heard": "astray",
+"score": 0.571
+},
+{
+"id": "w8-straight",
+"v": 3,
+"heard": "A straight.",
+"score": 0.667
+},
+{
+"id": "w8-twenty",
+"v": 0,
+"heard": "A twenty.",
+"score": 0.667
+},
+{
+"id": "w8-twenty",
+"v": 1,
+"heard": "A twenty.",
+"score": 0.667
+},
+{
+"id": "w8-twenty",
+"v": 2,
+"heard": "A twenty.",
+"score": 0.667
+},
+{
+"id": "w8-twenty",
+"v": 3,
+"heard": "20.",
+"score": 0.0
+},
+{
+"id": "w8-minutes",
+"v": 0,
+"heard": "minutes.",
+"score": 1.0
+},
+{
+"id": "w8-minutes",
+"v": 1,
+"heard": "minutes.",
+"score": 1.0
+},
+{
+"id": "w8-minutes",
+"v": 2,
+"heard": "minutes.",
+"score": 1.0
+},
+{
+"id": "w8-minutes",
+"v": 3,
+"heard": "minutes",
+"score": 1.0
+},
+{
+"id": "w8-a ticket",
+"v": 0,
+"heard": "I'll take it.",
+"score": 0.0
+},
+{
+"id": "w8-a ticket",
+"v": 1,
+"heard": "I'll take it.",
+"score": 0.0
+},
+{
+"id": "w8-a ticket",
+"v": 2,
+"heard": "I'll take it.",
+"score": 0.0
+},
+{
+"id": "w8-a ticket",
+"v": 3,
+"heard": "Our ticket.",
+"score": 0.5
+},
+{
+"id": "w8-is at six",
+"v": 0,
+"heard": "Is that six?",
+"score": 0.667
+},
+{
+"id": "w8-is at six",
+"v": 1,
+"heard": "Is that six?",
+"score": 0.667
+},
+{
+"id": "w8-is at six",
+"v": 2,
+"heard": "Is that six?",
+"score": 0.667
+},
+{
+"id": "w8-is at six",
+"v": 3,
+"heard": "is at six.",
+"score": 1.0
+},
+{
+"id": "w8-your seatbelt",
+"v": 0,
+"heard": "Your Seat Belt",
+"score": 0.4
+},
+{
+"id": "w8-your seatbelt",
+"v": 1,
+"heard": "your seat belt.",
+"score": 0.4
+},
+{
+"id": "w8-your seatbelt",
+"v": 2,
+"heard": "your seat belt",
+"score": 0.4
+},
+{
+"id": "w8-your seatbelt",
+"v": 3,
+"heard": "your seat belt.",
+"score": 0.4
+},
+{
+"id": "w9-hurts",
+"v": 0,
+"heard": "It hurts.",
+"score": 0.667
+},
+{
+"id": "w9-hurts",
+"v": 1,
+"heard": "It hurts.",
+"score": 0.667
+},
+{
+"id": "w9-hurts",
+"v": 2,
+"heard": "It hurts.",
+"score": 0.667
+},
+{
+"id": "w9-hurts",
+"v": 3,
+"heard": "It hurts.",
+"score": 0.667
+},
+{
+"id": "w9-to see",
+"v": 0,
+"heard": "Odyssey",
+"score": 0.0
+},
+{
+"id": "w9-to see",
+"v": 1,
+"heard": "Let us see.",
+"score": 0.4
+},
+{
+"id": "w9-to see",
+"v": 2,
+"heard": "Others see.",
+"score": 0.5
+},
+{
+"id": "w9-to see",
+"v": 3,
+"heard": "Let us see.",
+"score": 0.4
+},
+{
+"id": "w9-Take",
+"v": 0,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w9-Take",
+"v": 1,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w9-Take",
+"v": 2,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w9-Take",
+"v": 3,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w9-Drink",
+"v": 0,
+"heard": "drink",
+"score": 1.0
+},
+{
+"id": "w9-Drink",
+"v": 1,
+"heard": "drink",
+"score": 1.0
+},
+{
+"id": "w9-Drink",
+"v": 2,
+"heard": "A drink.",
+"score": 0.667
+},
+{
+"id": "w9-Drink",
+"v": 3,
+"heard": "Drink",
+"score": 1.0
+},
+{
+"id": "w9-Call",
+"v": 0,
+"heard": "a call.",
+"score": 0.667
+},
+{
+"id": "w9-Call",
+"v": 1,
+"heard": "A call.",
+"score": 0.667
+},
+{
+"id": "w9-Call",
+"v": 2,
+"heard": "I call.",
+"score": 0.667
+},
+{
+"id": "w9-Call",
+"v": 3,
+"heard": "Call",
+"score": 1.0
+},
+{
+"id": "w9-healthy",
+"v": 0,
+"heard": "Healthy.",
+"score": 1.0
+},
+{
+"id": "w9-healthy",
+"v": 1,
+"heard": "A healthy",
+"score": 0.667
+},
+{
+"id": "w9-healthy",
+"v": 2,
+"heard": "Healthy.",
+"score": 1.0
+},
+{
+"id": "w9-healthy",
+"v": 3,
+"heard": "Healthy",
+"score": 1.0
+},
+{
+"id": "w9-food",
+"v": 0,
+"heard": "FOOD",
+"score": 1.0
+},
+{
+"id": "w9-food",
+"v": 1,
+"heard": "The food.",
+"score": 0.667
+},
+{
+"id": "w9-food",
+"v": 2,
+"heard": "Food.",
+"score": 1.0
+},
+{
+"id": "w9-food",
+"v": 3,
+"heard": "FOOD",
+"score": 1.0
+},
+{
+"id": "w9-early",
+"v": 0,
+"heard": "Burly.",
+"score": 0.6
+},
+{
+"id": "w9-early",
+"v": 1,
+"heard": "Burly.",
+"score": 0.6
+},
+{
+"id": "w9-early",
+"v": 2,
+"heard": "Burly.",
+"score": 0.6
+},
+{
+"id": "w9-early",
+"v": 3,
+"heard": "Burly",
+"score": 0.6
+},
+{
+"id": "w9-fit",
+"v": 0,
+"heard": "Ovetta.",
+"score": 0.222
+},
+{
+"id": "w9-fit",
+"v": 1,
+"heard": "Oveta.",
+"score": 0.25
+},
+{
+"id": "w9-fit",
+"v": 2,
+"heard": "Or ved?",
+"score": 0.0
+},
+{
+"id": "w9-fit",
+"v": 3,
+"heard": "vid",
+"score": 0.333
+},
+{
+"id": "w9-to dust",
+"v": 0,
+"heard": "into dust.",
+"score": 0.5
+},
+{
+"id": "w9-to dust",
+"v": 1,
+"heard": "...with a dust.",
+"score": 0.4
+},
+{
+"id": "w9-to dust",
+"v": 2,
+"heard": "Wooded dust.",
+"score": 0.5
+},
+{
+"id": "w9-to dust",
+"v": 3,
+"heard": "to dust.",
+"score": 1.0
+},
+{
+"id": "w10-happy",
+"v": 0,
+"heard": "Happy",
+"score": 1.0
+},
+{
+"id": "w10-happy",
+"v": 1,
+"heard": "Happy",
+"score": 1.0
+},
+{
+"id": "w10-happy",
+"v": 2,
+"heard": "Happy",
+"score": 1.0
+},
+{
+"id": "w10-happy",
+"v": 3,
+"heard": "Happy",
+"score": 1.0
+},
+{
+"id": "w10-bored",
+"v": 0,
+"heard": "Bored",
+"score": 1.0
+},
+{
+"id": "w10-bored",
+"v": 1,
+"heard": "Bored",
+"score": 1.0
+},
+{
+"id": "w10-bored",
+"v": 2,
+"heard": "Bored",
+"score": 1.0
+},
+{
+"id": "w10-bored",
+"v": 3,
+"heard": "Bored",
+"score": 1.0
+},
+{
+"id": "w10-sad",
+"v": 0,
+"heard": "We sad.",
+"score": 0.667
+},
+{
+"id": "w10-sad",
+"v": 1,
+"heard": "We sad.",
+"score": 0.667
+},
+{
+"id": "w10-sad",
+"v": 2,
+"heard": "He sad.",
+"score": 0.667
+},
+{
+"id": "w10-sad",
+"v": 3,
+"heard": "sad",
+"score": 1.0
+},
+{
+"id": "w10-today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w10-today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w10-today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w10-today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w10-frustrated",
+"v": 0,
+"heard": "are frustrated.",
+"score": 0.667
+},
+{
+"id": "w10-frustrated",
+"v": 1,
+"heard": "are frustrated.",
+"score": 0.667
+},
+{
+"id": "w10-frustrated",
+"v": 2,
+"heard": "Frustrated",
+"score": 1.0
+},
+{
+"id": "w10-frustrated",
+"v": 3,
+"heard": "Frustrated.",
+"score": 1.0
+},
+{
+"id": "w10-shy",
+"v": 0,
+"heard": "The Shy",
+"score": 0.667
+},
+{
+"id": "w10-shy",
+"v": 1,
+"heard": "Shai",
+"score": 0.571
+},
+{
+"id": "w10-shy",
+"v": 2,
+"heard": "Shai",
+"score": 0.571
+},
+{
+"id": "w10-shy",
+"v": 3,
+"heard": "Shy.",
+"score": 1.0
+},
+{
+"id": "w10-are not",
+"v": 0,
+"heard": "or not.",
+"score": 0.5
+},
+{
+"id": "w10-are not",
+"v": 1,
+"heard": "or not.",
+"score": 0.5
+},
+{
+"id": "w10-are not",
+"v": 2,
+"heard": "or not.",
+"score": 0.5
+},
+{
+"id": "w10-are not",
+"v": 3,
+"heard": "Or not?",
+"score": 0.5
+},
+{
+"id": "w10-a problem",
+"v": 0,
+"heard": "The problem.",
+"score": 0.5
+},
+{
+"id": "w10-a problem",
+"v": 1,
+"heard": "The problem",
+"score": 0.5
+},
+{
+"id": "w10-a problem",
+"v": 2,
+"heard": "The problem.",
+"score": 0.5
+},
+{
+"id": "w10-a problem",
+"v": 3,
+"heard": "A problem.",
+"score": 1.0
+},
+{
+"id": "w10-sure",
+"v": 0,
+"heard": "Yes, sure.",
+"score": 0.667
+},
+{
+"id": "w10-sure",
+"v": 1,
+"heard": "Yes, sure.",
+"score": 0.667
+},
+{
+"id": "w10-sure",
+"v": 2,
+"heard": "Yes, sure.",
+"score": 0.667
+},
+{
+"id": "w10-sure",
+"v": 3,
+"heard": "Sure.",
+"score": 1.0
+},
+{
+"id": "w11-say",
+"v": 0,
+"heard": "I say.",
+"score": 0.667
+},
+{
+"id": "w11-say",
+"v": 1,
+"heard": "I'll say.",
+"score": 0.667
+},
+{
+"id": "w11-say",
+"v": 2,
+"heard": "I say.",
+"score": 0.667
+},
+{
+"id": "w11-say",
+"v": 3,
+"heard": "Say",
+"score": 1.0
+},
+{
+"id": "w11-in English",
+"v": 0,
+"heard": "in English.",
+"score": 1.0
+},
+{
+"id": "w11-in English",
+"v": 1,
+"heard": "in English.",
+"score": 1.0
+},
+{
+"id": "w11-in English",
+"v": 2,
+"heard": "and English.",
+"score": 0.5
+},
+{
+"id": "w11-in English",
+"v": 3,
+"heard": "in English.",
+"score": 1.0
+},
+{
+"id": "w11-seat",
+"v": 0,
+"heard": "Aswita",
+"score": 0.4
+},
+{
+"id": "w11-seat",
+"v": 1,
+"heard": "Aswita",
+"score": 0.4
+},
+{
+"id": "w11-seat",
+"v": 2,
+"heard": "Asrit",
+"score": 0.444
+},
+{
+"id": "w11-seat",
+"v": 3,
+"heard": "Asita",
+"score": 0.444
+},
+{
+"id": "w11-finish",
+"v": 0,
+"heard": "or vemeshu",
+"score": 0.0
+},
+{
+"id": "w11-finish",
+"v": 1,
+"heard": "I love you",
+"score": 0.0
+},
+{
+"id": "w11-finish",
+"v": 2,
+"heard": "Ovemeshu",
+"score": 0.286
+},
+{
+"id": "w11-finish",
+"v": 3,
+"heard": "Venice",
+"score": 0.333
+},
+{
+"id": "w11-arrive",
+"v": 0,
+"heard": "ARRIVE",
+"score": 1.0
+},
+{
+"id": "w11-arrive",
+"v": 1,
+"heard": "ARRIVE",
+"score": 1.0
+},
+{
+"id": "w11-arrive",
+"v": 2,
+"heard": "ARRIVE",
+"score": 1.0
+},
+{
+"id": "w11-arrive",
+"v": 3,
+"heard": "ARRIVE",
+"score": 1.0
+},
+{
+"id": "w11-me",
+"v": 0,
+"heard": "I'm me.",
+"score": 0.667
+},
+{
+"id": "w11-me",
+"v": 1,
+"heard": "I'm me.",
+"score": 0.667
+},
+{
+"id": "w11-me",
+"v": 2,
+"heard": "I'm me.",
+"score": 0.667
+},
+{
+"id": "w11-me",
+"v": 3,
+"heard": "Me.",
+"score": 1.0
+},
+{
+"id": "w11-doing",
+"v": 0,
+"heard": "A doing.",
+"score": 0.667
+},
+{
+"id": "w11-doing",
+"v": 1,
+"heard": "A do-ing.",
+"score": 0.0
+},
+{
+"id": "w11-doing",
+"v": 2,
+"heard": "A doing.",
+"score": 0.667
+},
+{
+"id": "w11-doing",
+"v": 3,
+"heard": "Doing.",
+"score": 1.0
+},
+{
+"id": "s12-1",
+"v": 0,
+"heard": "Hello, this is Muhammed.",
+"score": 0.75
+},
+{
+"id": "s12-1",
+"v": 1,
+"heard": "Hello this is Mohamad.",
+"score": 0.75
+},
+{
+"id": "w12-Mohamed",
+"v": 0,
+"heard": "Mohammed",
+"score": 0.933
+},
+{
+"id": "w12-Mohamed",
+"v": 1,
+"heard": "Mohammed",
+"score": 0.933
+},
+{
+"id": "w12-Mohamed",
+"v": 2,
+"heard": "Mohammed",
+"score": 0.933
+},
+{
+"id": "w12-Mohamed",
+"v": 3,
+"heard": "Mohammed",
+"score": 0.933
+},
+{
+"id": "w12-leave",
+"v": 0,
+"heard": "Leave.",
+"score": 1.0
+},
+{
+"id": "w12-leave",
+"v": 1,
+"heard": "Leave.",
+"score": 1.0
+},
+{
+"id": "w12-leave",
+"v": 2,
+"heard": "Leave.",
+"score": 1.0
+},
+{
+"id": "w12-leave",
+"v": 3,
+"heard": "Leave.",
+"score": 1.0
+},
+{
+"id": "w12-Send me",
+"v": 0,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w12-Send me",
+"v": 1,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w12-Send me",
+"v": 2,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w12-Send me",
+"v": 3,
+"heard": "Send me",
+"score": 1.0
+},
+{
+"id": "w12-on WhatsApp",
+"v": 0,
+"heard": "Lawn What's App",
+"score": 0.0
+},
+{
+"id": "w12-on WhatsApp",
+"v": 1,
+"heard": "Lawn What's App",
+"score": 0.0
+},
+{
+"id": "w12-on WhatsApp",
+"v": 2,
+"heard": "Lawn What's App",
+"score": 0.0
+},
+{
+"id": "w12-on WhatsApp",
+"v": 3,
+"heard": "on WhatsApp.",
+"score": 1.0
+},
+{
+"id": "w12-for calling",
+"v": 0,
+"heard": "Defer calling.",
+"score": 0.5
+},
+{
+"id": "w12-for calling",
+"v": 1,
+"heard": "before calling.",
+"score": 0.5
+},
+{
+"id": "w12-for calling",
+"v": 2,
+"heard": "before calling.",
+"score": 0.5
+},
+{
+"id": "w12-for calling",
+"v": 3,
+"heard": "for calling.",
+"score": 1.0
+},
+{
+"id": "w12-Check",
+"v": 0,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w12-Check",
+"v": 1,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w12-Check",
+"v": 2,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w12-Check",
+"v": 3,
+"heard": "Jack.",
+"score": 0.444
+},
+{
+"id": "w13-at ten",
+"v": 0,
+"heard": "That's him.",
+"score": 0.0
+},
+{
+"id": "w13-at ten",
+"v": 1,
+"heard": "I had ten.",
+"score": 0.4
+},
+{
+"id": "w13-at ten",
+"v": 2,
+"heard": "I got 10.",
+"score": 0.4
+},
+{
+"id": "w13-at ten",
+"v": 3,
+"heard": "I had ten.",
+"score": 0.4
+},
+{
+"id": "w13-check",
+"v": 0,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w13-check",
+"v": 1,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w13-check",
+"v": 2,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w13-check",
+"v": 3,
+"heard": "Jack.",
+"score": 0.444
+},
+{
+"id": "w13-send me",
+"v": 0,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w13-send me",
+"v": 1,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w13-send me",
+"v": 2,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w13-send me",
+"v": 3,
+"heard": "Send me",
+"score": 1.0
+},
+{
+"id": "w13-to finish",
+"v": 0,
+"heard": "To finish.",
+"score": 1.0
+},
+{
+"id": "w13-to finish",
+"v": 1,
+"heard": "To finish.",
+"score": 1.0
+},
+{
+"id": "w13-to finish",
+"v": 2,
+"heard": "To finish.",
+"score": 1.0
+},
+{
+"id": "w13-to finish",
+"v": 3,
+"heard": "The finish.",
+"score": 0.5
+},
+{
+"id": "w13-on it",
+"v": 0,
+"heard": "LON-IT!",
+"score": 0.5
+},
+{
+"id": "w13-on it",
+"v": 1,
+"heard": "Lawn it.",
+"score": 0.5
+},
+{
+"id": "w13-on it",
+"v": 2,
+"heard": "LON-IT",
+"score": 0.5
+},
+{
+"id": "w13-on it",
+"v": 3,
+"heard": "lawn it",
+"score": 0.5
+},
+{
+"id": "w13-work",
+"v": 0,
+"heard": "work",
+"score": 1.0
+},
+{
+"id": "w13-work",
+"v": 1,
+"heard": "work.",
+"score": 1.0
+},
+{
+"id": "w13-work",
+"v": 2,
+"heard": "work",
+"score": 1.0
+},
+{
+"id": "w13-work",
+"v": 3,
+"heard": "work.",
+"score": 1.0
+},
+{
+"id": "w13-three",
+"v": 0,
+"heard": "A three.",
+"score": 0.667
+},
+{
+"id": "w13-three",
+"v": 1,
+"heard": "A three.",
+"score": 0.667
+},
+{
+"id": "w13-three",
+"v": 2,
+"heard": "A three.",
+"score": 0.667
+},
+{
+"id": "w13-three",
+"v": 3,
+"heard": "3.",
+"score": 1.0
+},
+{
+"id": "w13-Any",
+"v": 0,
+"heard": "They're me.",
+"score": 0.0
+},
+{
+"id": "w13-Any",
+"v": 1,
+"heard": "than eating.",
+"score": 0.0
+},
+{
+"id": "w13-Any",
+"v": 2,
+"heard": "They're kneeing.",
+"score": 0.0
+},
+{
+"id": "w13-Any",
+"v": 3,
+"heard": "Annie!",
+"score": 0.5
+},
+{
+"id": "w13-questions",
+"v": 0,
+"heard": "Questions?",
+"score": 1.0
+},
+{
+"id": "w13-questions",
+"v": 1,
+"heard": "Questions?",
+"score": 1.0
+},
+{
+"id": "w13-questions",
+"v": 2,
+"heard": "or questions.",
+"score": 0.667
+},
+{
+"id": "w13-questions",
+"v": 3,
+"heard": "Questions?",
+"score": 1.0
+},
+{
+"id": "w13-sign here",
+"v": 0,
+"heard": "Assign here.",
+"score": 0.5
+},
+{
+"id": "w13-sign here",
+"v": 1,
+"heard": "Assign here.",
+"score": 0.5
+},
+{
+"id": "w13-sign here",
+"v": 2,
+"heard": "the sign here.",
+"score": 0.8
+},
+{
+"id": "w13-sign here",
+"v": 3,
+"heard": "Sign here.",
+"score": 1.0
+},
+{
+"id": "w13-Save",
+"v": 0,
+"heard": "A save.",
+"score": 0.667
+},
+{
+"id": "w13-Save",
+"v": 1,
+"heard": "A save.",
+"score": 0.667
+},
+{
+"id": "w13-Save",
+"v": 2,
+"heard": "A save.",
+"score": 0.667
+},
+{
+"id": "w13-Save",
+"v": 3,
+"heard": "Save.",
+"score": 1.0
+},
+{
+"id": "w13-today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w13-today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w13-today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w13-today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w13-the data",
+"v": 0,
+"heard": "The Deira",
+"score": 0.5
+},
+{
+"id": "w13-the data",
+"v": 1,
+"heard": "The Day Hero",
+"score": 0.4
+},
+{
+"id": "w13-the data",
+"v": 2,
+"heard": "The Deira",
+"score": 0.5
+},
+{
+"id": "w13-the data",
+"v": 3,
+"heard": "The day era.",
+"score": 0.4
+},
+{
+"id": "s14-4",
+"v": 0,
+"heard": "I fix the mistake.",
+"score": 0.75
+},
+{
+"id": "s14-4",
+"v": 1,
+"heard": "I fix the mistake.",
+"score": 0.75
+},
+{
+"id": "w14-send me",
+"v": 0,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w14-send me",
+"v": 1,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w14-send me",
+"v": 2,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w14-send me",
+"v": 3,
+"heard": "Send me",
+"score": 1.0
+},
+{
+"id": "w14-check",
+"v": 0,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w14-check",
+"v": 1,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w14-check",
+"v": 2,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w14-check",
+"v": 3,
+"heard": "Jack.",
+"score": 0.444
+},
+{
+"id": "w14-statement",
+"v": 0,
+"heard": "A statement.",
+"score": 0.667
+},
+{
+"id": "w14-statement",
+"v": 1,
+"heard": "A statement.",
+"score": 0.667
+},
+{
+"id": "w14-statement",
+"v": 2,
+"heard": "A statement.",
+"score": 0.667
+},
+{
+"id": "w14-statement",
+"v": 3,
+"heard": "A statement.",
+"score": 0.667
+},
+{
+"id": "w14-increased",
+"v": 0,
+"heard": "increased.",
+"score": 1.0
+},
+{
+"id": "w14-increased",
+"v": 1,
+"heard": "Increased.",
+"score": 1.0
+},
+{
+"id": "w14-increased",
+"v": 2,
+"heard": "increased.",
+"score": 1.0
+},
+{
+"id": "w14-increased",
+"v": 3,
+"heard": "increased",
+"score": 1.0
+},
+{
+"id": "w14-paid",
+"v": 0,
+"heard": "Paid.",
+"score": 1.0
+},
+{
+"id": "w14-paid",
+"v": 1,
+"heard": "I'm paid.",
+"score": 0.667
+},
+{
+"id": "w14-paid",
+"v": 2,
+"heard": "Paid.",
+"score": 1.0
+},
+{
+"id": "w14-paid",
+"v": 3,
+"heard": "Paid.",
+"score": 1.0
+},
+{
+"id": "w14-in full",
+"v": 0,
+"heard": "in full.",
+"score": 1.0
+},
+{
+"id": "w14-in full",
+"v": 1,
+"heard": "in full.",
+"score": 1.0
+},
+{
+"id": "w14-in full",
+"v": 2,
+"heard": "in full.",
+"score": 1.0
+},
+{
+"id": "w14-in full",
+"v": 3,
+"heard": "in full.",
+"score": 1.0
+},
+{
+"id": "w14-half",
+"v": 0,
+"heard": "You have.",
+"score": 0.0
+},
+{
+"id": "w14-half",
+"v": 1,
+"heard": "You have.",
+"score": 0.0
+},
+{
+"id": "w14-half",
+"v": 2,
+"heard": "You have.",
+"score": 0.0
+},
+{
+"id": "w14-half",
+"v": 3,
+"heard": "You have.",
+"score": 0.0
+},
+{
+"id": "w14-today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w14-today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w14-today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w14-today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w14-collect",
+"v": 0,
+"heard": "and collect.",
+"score": 0.667
+},
+{
+"id": "w14-collect",
+"v": 1,
+"heard": "Collect.",
+"score": 1.0
+},
+{
+"id": "w14-collect",
+"v": 2,
+"heard": "and collect.",
+"score": 0.667
+},
+{
+"id": "w14-collect",
+"v": 3,
+"heard": "Collect.",
+"score": 1.0
+},
+{
+"id": "w14-a receipt",
+"v": 0,
+"heard": "Our receipt.",
+"score": 0.5
+},
+{
+"id": "w14-a receipt",
+"v": 1,
+"heard": "receipt",
+"score": 0.667
+},
+{
+"id": "w14-a receipt",
+"v": 2,
+"heard": "receipt",
+"score": 0.667
+},
+{
+"id": "w14-a receipt",
+"v": 3,
+"heard": "Our Receipt",
+"score": 0.5
+},
+{
+"id": "s15-2",
+"v": 0,
+"heard": "We have 15 suppliers.",
+"score": 0.75
+},
+{
+"id": "s15-2",
+"v": 1,
+"heard": "We have 15 suppliers.",
+"score": 0.75
+},
+{
+"id": "s15-13",
+"v": 0,
+"heard": "We need a 30% deposit.",
+"score": 0.727
+},
+{
+"id": "s15-13",
+"v": 1,
+"heard": "We need a 30% deposit.",
+"score": 0.727
+},
+{
+"id": "s15-23",
+"v": 0,
+"heard": "We received your catalog.",
+"score": 0.75
+},
+{
+"id": "s15-23",
+"v": 1,
+"heard": "We received your catalogue.",
+"score": 1.0
+},
+{
+"id": "w15-I deal",
+"v": 0,
+"heard": "Ideal.",
+"score": 0.0
+},
+{
+"id": "w15-I deal",
+"v": 1,
+"heard": "Ideal.",
+"score": 0.0
+},
+{
+"id": "w15-I deal",
+"v": 2,
+"heard": "Ideal.",
+"score": 0.0
+},
+{
+"id": "w15-I deal",
+"v": 3,
+"heard": "Ideal.",
+"score": 0.0
+},
+{
+"id": "w15-fifteen",
+"v": 0,
+"heard": "A VIF team",
+"score": 0.0
+},
+{
+"id": "w15-fifteen",
+"v": 1,
+"heard": "A VEFTEEN",
+"score": 0.0
+},
+{
+"id": "w15-fifteen",
+"v": 2,
+"heard": "15",
+"score": 0.0
+},
+{
+"id": "w15-fifteen",
+"v": 3,
+"heard": "15.",
+"score": 0.0
+},
+{
+"id": "w15-suppliers",
+"v": 0,
+"heard": "the suppliers.",
+"score": 0.667
+},
+{
+"id": "w15-suppliers",
+"v": 1,
+"heard": "and suppliers.",
+"score": 0.667
+},
+{
+"id": "w15-suppliers",
+"v": 2,
+"heard": "the suppliers.",
+"score": 0.667
+},
+{
+"id": "w15-suppliers",
+"v": 3,
+"heard": "Suppliers",
+"score": 1.0
+},
+{
+"id": "w15-to place",
+"v": 0,
+"heard": "to place.",
+"score": 1.0
+},
+{
+"id": "w15-to place",
+"v": 1,
+"heard": "The place.",
+"score": 0.5
+},
+{
+"id": "w15-to place",
+"v": 2,
+"heard": "The place.",
+"score": 0.5
+},
+{
+"id": "w15-to place",
+"v": 3,
+"heard": "The place.",
+"score": 0.5
+},
+{
+"id": "w15-an order",
+"v": 0,
+"heard": "Then order.",
+"score": 0.5
+},
+{
+"id": "w15-an order",
+"v": 1,
+"heard": "And order.",
+"score": 0.5
+},
+{
+"id": "w15-an order",
+"v": 2,
+"heard": "and order.",
+"score": 0.5
+},
+{
+"id": "w15-an order",
+"v": 3,
+"heard": "and order.",
+"score": 0.5
+},
+{
+"id": "w15-a better",
+"v": 0,
+"heard": "The better.",
+"score": 0.5
+},
+{
+"id": "w15-a better",
+"v": 1,
+"heard": "The better.",
+"score": 0.5
+},
+{
+"id": "w15-a better",
+"v": 2,
+"heard": "Le Batter",
+"score": 0.0
+},
+{
+"id": "w15-a better",
+"v": 3,
+"heard": "or better.",
+"score": 0.5
+},
+{
+"id": "w15-a thirty",
+"v": 0,
+"heard": "A thirty.",
+"score": 1.0
+},
+{
+"id": "w15-a thirty",
+"v": 1,
+"heard": "A thirty.",
+"score": 1.0
+},
+{
+"id": "w15-a thirty",
+"v": 2,
+"heard": "authority",
+"score": 0.0
+},
+{
+"id": "w15-a thirty",
+"v": 3,
+"heard": "A thirty.",
+"score": 1.0
+},
+{
+"id": "w15-percent",
+"v": 0,
+"heard": "a percent.",
+"score": 0.667
+},
+{
+"id": "w15-percent",
+"v": 1,
+"heard": "a percent.",
+"score": 0.667
+},
+{
+"id": "w15-percent",
+"v": 2,
+"heard": "or percent.",
+"score": 0.667
+},
+{
+"id": "w15-percent",
+"v": 3,
+"heard": "percent",
+"score": 1.0
+},
+{
+"id": "w15-today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w15-today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w15-today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w15-today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w15-Some of",
+"v": 0,
+"heard": "A sum of",
+"score": 0.4
+},
+{
+"id": "w15-Some of",
+"v": 1,
+"heard": "The sum of",
+"score": 0.4
+},
+{
+"id": "w15-Some of",
+"v": 2,
+"heard": "and some other.",
+"score": 0.4
+},
+{
+"id": "w15-Some of",
+"v": 3,
+"heard": "The sum of it.",
+"score": 0.333
+},
+{
+"id": "w15-your catalogue",
+"v": 0,
+"heard": "your catalog.",
+"score": 0.5
+},
+{
+"id": "w15-your catalogue",
+"v": 1,
+"heard": "Your catalog.",
+"score": 0.5
+},
+{
+"id": "w15-your catalogue",
+"v": 2,
+"heard": "your catalog.",
+"score": 0.5
+},
+{
+"id": "w15-your catalogue",
+"v": 3,
+"heard": "your catalog.",
+"score": 0.5
+},
+{
+"id": "w15-confirm",
+"v": 0,
+"heard": "It can firm.",
+"score": 0.0
+},
+{
+"id": "w15-confirm",
+"v": 1,
+"heard": "It can firm.",
+"score": 0.0
+},
+{
+"id": "w15-confirm",
+"v": 2,
+"heard": "It can firm.",
+"score": 0.0
+},
+{
+"id": "w15-confirm",
+"v": 3,
+"heard": "Confirm.",
+"score": 1.0
+},
+{
+"id": "w15-for your",
+"v": 0,
+"heard": "For your.",
+"score": 1.0
+},
+{
+"id": "w15-for your",
+"v": 1,
+"heard": "for your.",
+"score": 1.0
+},
+{
+"id": "w15-for your",
+"v": 2,
+"heard": "The four you're.",
+"score": 0.0
+},
+{
+"id": "w15-for your",
+"v": 3,
+"heard": "for your.",
+"score": 1.0
+},
+{
+"id": "w15-quick",
+"v": 0,
+"heard": "quick",
+"score": 1.0
+},
+{
+"id": "w15-quick",
+"v": 1,
+"heard": "Quick!",
+"score": 1.0
+},
+{
+"id": "w15-quick",
+"v": 2,
+"heard": "And quick!",
+"score": 0.667
+},
+{
+"id": "w15-quick",
+"v": 3,
+"heard": "Quick!",
+"score": 1.0
+},
+{
+"id": "w16-flooring",
+"v": 0,
+"heard": "the flooring",
+"score": 0.667
+},
+{
+"id": "w16-flooring",
+"v": 1,
+"heard": "the flooring",
+"score": 0.667
+},
+{
+"id": "w16-flooring",
+"v": 2,
+"heard": "the flooring",
+"score": 0.667
+},
+{
+"id": "w16-flooring",
+"v": 3,
+"heard": "flooring",
+"score": 1.0
+},
+{
+"id": "w16-arrive",
+"v": 0,
+"heard": "ARRIVE",
+"score": 1.0
+},
+{
+"id": "w16-arrive",
+"v": 1,
+"heard": "ARRIVE",
+"score": 1.0
+},
+{
+"id": "w16-arrive",
+"v": 2,
+"heard": "ARRIVE",
+"score": 1.0
+},
+{
+"id": "w16-arrive",
+"v": 3,
+"heard": "ARRIVE",
+"score": 1.0
+},
+{
+"id": "w16-send me",
+"v": 0,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w16-send me",
+"v": 1,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w16-send me",
+"v": 2,
+"heard": "Ascend me.",
+"score": 0.5
+},
+{
+"id": "w16-send me",
+"v": 3,
+"heard": "Send me",
+"score": 1.0
+},
+{
+"id": "w16-is at",
+"v": 0,
+"heard": "Who is that?",
+"score": 0.4
+},
+{
+"id": "w16-is at",
+"v": 1,
+"heard": "Who is that?",
+"score": 0.4
+},
+{
+"id": "w16-is at",
+"v": 2,
+"heard": "Who is that?",
+"score": 0.4
+},
+{
+"id": "w16-is at",
+"v": 3,
+"heard": "Is that?",
+"score": 0.5
+},
+{
+"id": "w16-took",
+"v": 0,
+"heard": "and talk.",
+"score": 0.0
+},
+{
+"id": "w16-took",
+"v": 1,
+"heard": "and talk.",
+"score": 0.0
+},
+{
+"id": "w16-took",
+"v": 2,
+"heard": "and talk.",
+"score": 0.0
+},
+{
+"id": "w16-took",
+"v": 3,
+"heard": "I'm talking.",
+"score": 0.0
+},
+{
+"id": "w16-fees",
+"v": 0,
+"heard": "A fees.",
+"score": 0.667
+},
+{
+"id": "w16-fees",
+"v": 1,
+"heard": "Of ease.",
+"score": 0.0
+},
+{
+"id": "w16-fees",
+"v": 2,
+"heard": "of these.",
+"score": 0.0
+},
+{
+"id": "w16-fees",
+"v": 3,
+"heard": "These",
+"score": 0.444
+},
+{
+"id": "w16-pack",
+"v": 0,
+"heard": "Back.",
+"score": 0.75
+},
+{
+"id": "w16-pack",
+"v": 1,
+"heard": "Back.",
+"score": 0.75
+},
+{
+"id": "w16-pack",
+"v": 2,
+"heard": "Pack.",
+"score": 1.0
+},
+{
+"id": "w16-pack",
+"v": 3,
+"heard": "PAK",
+"score": 0.857
+},
+{
+"id": "w16-today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w16-today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w16-today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w16-today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w16-for shipping",
+"v": 0,
+"heard": "over shipping.",
+"score": 0.5
+},
+{
+"id": "w16-for shipping",
+"v": 1,
+"heard": "over shipping.",
+"score": 0.5
+},
+{
+"id": "w16-for shipping",
+"v": 2,
+"heard": "over shipping.",
+"score": 0.5
+},
+{
+"id": "w16-for shipping",
+"v": 3,
+"heard": "for shipping.",
+"score": 1.0
+},
+{
+"id": "w16-weighs",
+"v": 0,
+"heard": "Waze",
+"score": 0.4
+},
+{
+"id": "w16-weighs",
+"v": 1,
+"heard": "Waze",
+"score": 0.4
+},
+{
+"id": "w16-weighs",
+"v": 2,
+"heard": "Waze",
+"score": 0.4
+},
+{
+"id": "w16-weighs",
+"v": 3,
+"heard": "Waze",
+"score": 0.4
+},
+{
+"id": "w16-twenty",
+"v": 0,
+"heard": "A twenty.",
+"score": 0.667
+},
+{
+"id": "w16-twenty",
+"v": 1,
+"heard": "A twenty.",
+"score": 0.667
+},
+{
+"id": "w16-twenty",
+"v": 2,
+"heard": "A twenty.",
+"score": 0.667
+},
+{
+"id": "w16-twenty",
+"v": 3,
+"heard": "20.",
+"score": 0.0
+},
+{
+"id": "w16-ten thousand",
+"v": 0,
+"heard": "10,000",
+"score": 0.5
+},
+{
+"id": "w16-ten thousand",
+"v": 1,
+"heard": "10,000",
+"score": 0.5
+},
+{
+"id": "w16-ten thousand",
+"v": 2,
+"heard": "10,000",
+"score": 0.5
+},
+{
+"id": "w16-ten thousand",
+"v": 3,
+"heard": "10,000",
+"score": 0.5
+},
+{
+"id": "w17-It is cheap",
+"v": 0,
+"heard": "there is cheap",
+"score": 0.667
+},
+{
+"id": "w17-It is cheap",
+"v": 1,
+"heard": "there is cheap",
+"score": 0.667
+},
+{
+"id": "w17-It is cheap",
+"v": 2,
+"heard": "There is cheap.",
+"score": 0.667
+},
+{
+"id": "w17-It is cheap",
+"v": 3,
+"heard": "It is cheap.",
+"score": 1.0
+},
+{
+"id": "w17-to see",
+"v": 0,
+"heard": "Odyssey",
+"score": 0.0
+},
+{
+"id": "w17-to see",
+"v": 1,
+"heard": "Let us see.",
+"score": 0.4
+},
+{
+"id": "w17-to see",
+"v": 2,
+"heard": "Others see.",
+"score": 0.5
+},
+{
+"id": "w17-to see",
+"v": 3,
+"heard": "Let us see.",
+"score": 0.4
+},
+{
+"id": "w18-playing",
+"v": 0,
+"heard": "or playing.",
+"score": 0.667
+},
+{
+"id": "w18-playing",
+"v": 1,
+"heard": "or playing.",
+"score": 0.667
+},
+{
+"id": "w18-playing",
+"v": 2,
+"heard": "or playing.",
+"score": 0.667
+},
+{
+"id": "w18-playing",
+"v": 3,
+"heard": "Playing",
+"score": 1.0
+},
+{
+"id": "w18-swimming",
+"v": 0,
+"heard": "Swimming",
+"score": 1.0
+},
+{
+"id": "w18-swimming",
+"v": 1,
+"heard": "Swimming",
+"score": 1.0
+},
+{
+"id": "w18-swimming",
+"v": 2,
+"heard": "Swimming",
+"score": 1.0
+},
+{
+"id": "w18-swimming",
+"v": 3,
+"heard": "Swimming",
+"score": 1.0
+},
+{
+"id": "w18-starts",
+"v": 0,
+"heard": "A start.",
+"score": 0.0
+},
+{
+"id": "w18-starts",
+"v": 1,
+"heard": "He starts.",
+"score": 0.667
+},
+{
+"id": "w18-starts",
+"v": 2,
+"heard": "It starts.",
+"score": 0.667
+},
+{
+"id": "w18-starts",
+"v": 3,
+"heard": "It starts.",
+"score": 0.667
+},
+{
+"id": "w18-at eight",
+"v": 0,
+"heard": "I'll add 8.",
+"score": 0.4
+},
+{
+"id": "w18-at eight",
+"v": 1,
+"heard": "I'll add 8.",
+"score": 0.4
+},
+{
+"id": "w18-at eight",
+"v": 2,
+"heard": "I'll add eight.",
+"score": 0.4
+},
+{
+"id": "w18-at eight",
+"v": 3,
+"heard": "I had eight.",
+"score": 0.4
+},
+{
+"id": "w18-won",
+"v": 0,
+"heard": "1",
+"score": 0.667
+},
+{
+"id": "w18-won",
+"v": 1,
+"heard": "1",
+"score": 0.667
+},
+{
+"id": "w18-won",
+"v": 2,
+"heard": "1",
+"score": 0.667
+},
+{
+"id": "w18-won",
+"v": 3,
+"heard": "ONE",
+"score": 0.667
+},
+{
+"id": "w18-movies",
+"v": 0,
+"heard": "A move is.",
+"score": 0.0
+},
+{
+"id": "w18-movies",
+"v": 1,
+"heard": "A move is.",
+"score": 0.0
+},
+{
+"id": "w18-movies",
+"v": 2,
+"heard": "A move is.",
+"score": 0.0
+},
+{
+"id": "w18-movies",
+"v": 3,
+"heard": "Movers",
+"score": 0.833
+},
+{
+"id": "w18-drawing",
+"v": 0,
+"heard": "Drawing",
+"score": 1.0
+},
+{
+"id": "w18-drawing",
+"v": 1,
+"heard": "Drawing",
+"score": 1.0
+},
+{
+"id": "w18-drawing",
+"v": 2,
+"heard": "A drawing.",
+"score": 0.667
+},
+{
+"id": "w18-drawing",
+"v": 3,
+"heard": "Drawing",
+"score": 1.0
+},
+{
+"id": "w18-fishing",
+"v": 0,
+"heard": "Viching",
+"score": 0.714
+},
+{
+"id": "w18-fishing",
+"v": 1,
+"heard": "Vishing",
+"score": 0.857
+},
+{
+"id": "w18-fishing",
+"v": 2,
+"heard": "OVISHING",
+"score": 0.8
+},
+{
+"id": "w18-fishing",
+"v": 3,
+"heard": "Vishing",
+"score": 0.857
+},
+{
+"id": "w18-cold",
+"v": 0,
+"heard": "A cold.",
+"score": 0.667
+},
+{
+"id": "w18-cold",
+"v": 1,
+"heard": "A cold.",
+"score": 0.667
+},
+{
+"id": "w18-cold",
+"v": 2,
+"heard": "Be cold.",
+"score": 0.667
+},
+{
+"id": "w18-cold",
+"v": 3,
+"heard": "Cold",
+"score": 1.0
+},
+{
+"id": "w18-juice",
+"v": 0,
+"heard": "Jews",
+"score": 0.444
+},
+{
+"id": "w18-juice",
+"v": 1,
+"heard": "Jews",
+"score": 0.444
+},
+{
+"id": "w18-juice",
+"v": 2,
+"heard": "and Jews.",
+"score": 0.0
+},
+{
+"id": "w18-juice",
+"v": 3,
+"heard": "Jews.",
+"score": 0.444
+},
+{
+"id": "w18-makes",
+"v": 0,
+"heard": "Makes",
+"score": 1.0
+},
+{
+"id": "w18-makes",
+"v": 1,
+"heard": "Makes",
+"score": 1.0
+},
+{
+"id": "w18-makes",
+"v": 2,
+"heard": "makes",
+"score": 1.0
+},
+{
+"id": "w18-makes",
+"v": 3,
+"heard": "makes.",
+"score": 1.0
+},
+{
+"id": "w19-at eight",
+"v": 0,
+"heard": "I'll add 8.",
+"score": 0.4
+},
+{
+"id": "w19-at eight",
+"v": 1,
+"heard": "I'll add 8.",
+"score": 0.4
+},
+{
+"id": "w19-at eight",
+"v": 2,
+"heard": "I'll add eight.",
+"score": 0.4
+},
+{
+"id": "w19-at eight",
+"v": 3,
+"heard": "I had eight.",
+"score": 0.4
+},
+{
+"id": "w19-early",
+"v": 0,
+"heard": "Burly.",
+"score": 0.6
+},
+{
+"id": "w19-early",
+"v": 1,
+"heard": "Burly.",
+"score": 0.6
+},
+{
+"id": "w19-early",
+"v": 2,
+"heard": "Burly.",
+"score": 0.6
+},
+{
+"id": "w19-early",
+"v": 3,
+"heard": "Burly",
+"score": 0.6
+},
+{
+"id": "w19-chicken",
+"v": 0,
+"heard": "A chicken.",
+"score": 0.667
+},
+{
+"id": "w19-chicken",
+"v": 1,
+"heard": "A chicken.",
+"score": 0.667
+},
+{
+"id": "w19-chicken",
+"v": 2,
+"heard": "A chicken.",
+"score": 0.667
+},
+{
+"id": "w19-chicken",
+"v": 3,
+"heard": "CHICKEN",
+"score": 1.0
+},
+{
+"id": "w19-with rice",
+"v": 0,
+"heard": "with rice.",
+"score": 1.0
+},
+{
+"id": "w19-with rice",
+"v": 1,
+"heard": "with rice.",
+"score": 1.0
+},
+{
+"id": "w19-with rice",
+"v": 2,
+"heard": "with rice.",
+"score": 1.0
+},
+{
+"id": "w19-with rice",
+"v": 3,
+"heard": "with rice.",
+"score": 1.0
+},
+{
+"id": "w19-some juice",
+"v": 0,
+"heard": "are some Jews.",
+"score": 0.4
+},
+{
+"id": "w19-some juice",
+"v": 1,
+"heard": "are some Jews.",
+"score": 0.4
+},
+{
+"id": "w19-some juice",
+"v": 2,
+"heard": "I'm Jews.",
+"score": 0.0
+},
+{
+"id": "w19-some juice",
+"v": 3,
+"heard": "Some Jews",
+"score": 0.5
+},
+{
+"id": "w19-clothes",
+"v": 0,
+"heard": "It clothes.",
+"score": 0.667
+},
+{
+"id": "w19-clothes",
+"v": 1,
+"heard": "and clothes.",
+"score": 0.667
+},
+{
+"id": "w19-clothes",
+"v": 2,
+"heard": "It clothes.",
+"score": 0.667
+},
+{
+"id": "w19-clothes",
+"v": 3,
+"heard": "and clothes.",
+"score": 0.667
+},
+{
+"id": "w19-a rest",
+"v": 0,
+"heard": "or rest.",
+"score": 0.5
+},
+{
+"id": "w19-a rest",
+"v": 1,
+"heard": "or arrest.",
+"score": 0.0
+},
+{
+"id": "w19-a rest",
+"v": 2,
+"heard": "or rest.",
+"score": 0.5
+},
+{
+"id": "w19-a rest",
+"v": 3,
+"heard": "or rest.",
+"score": 0.5
+},
+{
+"id": "w19-me",
+"v": 0,
+"heard": "I'm me.",
+"score": 0.667
+},
+{
+"id": "w19-me",
+"v": 1,
+"heard": "I'm me.",
+"score": 0.667
+},
+{
+"id": "w19-me",
+"v": 2,
+"heard": "I'm me.",
+"score": 0.667
+},
+{
+"id": "w19-me",
+"v": 3,
+"heard": "Me.",
+"score": 1.0
+},
+{
+"id": "w19-job",
+"v": 0,
+"heard": "Job",
+"score": 1.0
+},
+{
+"id": "w19-job",
+"v": 1,
+"heard": "job",
+"score": 1.0
+},
+{
+"id": "w19-job",
+"v": 2,
+"heard": "Job",
+"score": 1.0
+},
+{
+"id": "w19-job",
+"v": 3,
+"heard": "Job",
+"score": 1.0
+},
+{
+"id": "w19-week",
+"v": 0,
+"heard": "WEAK",
+"score": 0.75
+},
+{
+"id": "w19-week",
+"v": 1,
+"heard": "Weka.",
+"score": 0.75
+},
+{
+"id": "w19-week",
+"v": 2,
+"heard": "Weak.",
+"score": 0.75
+},
+{
+"id": "w19-week",
+"v": 3,
+"heard": "weak.",
+"score": 0.75
+},
+{
+"id": "w19-been",
+"v": 0,
+"heard": "Ben!",
+"score": 0.857
+},
+{
+"id": "w19-been",
+"v": 1,
+"heard": "You've been...",
+"score": 0.667
+},
+{
+"id": "w19-been",
+"v": 2,
+"heard": "Ben!",
+"score": 0.857
+},
+{
+"id": "w19-been",
+"v": 3,
+"heard": "Ben",
+"score": 0.857
+},
+{
+"id": "w19-play",
+"v": 0,
+"heard": "PLAY",
+"score": 1.0
+},
+{
+"id": "w19-play",
+"v": 1,
+"heard": "Play",
+"score": 1.0
+},
+{
+"id": "w19-play",
+"v": 2,
+"heard": "I'll play.",
+"score": 0.667
+},
+{
+"id": "w19-play",
+"v": 3,
+"heard": "PLAY",
+"score": 1.0
+},
+{
+"id": "w20-Take",
+"v": 0,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w20-Take",
+"v": 1,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w20-Take",
+"v": 2,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w20-Take",
+"v": 3,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w21-seen",
+"v": 0,
+"heard": "Aseem",
+"score": 0.667
+},
+{
+"id": "w21-seen",
+"v": 1,
+"heard": "Aseem",
+"score": 0.667
+},
+{
+"id": "w21-seen",
+"v": 2,
+"heard": "Aseem",
+"score": 0.667
+},
+{
+"id": "w21-seen",
+"v": 3,
+"heard": "A scene.",
+"score": 0.0
+},
+{
+"id": "w21-snow",
+"v": 0,
+"heard": "It's no.",
+"score": 0.0
+},
+{
+"id": "w21-snow",
+"v": 1,
+"heard": "It's no.",
+"score": 0.0
+},
+{
+"id": "w21-snow",
+"v": 2,
+"heard": "It's no.",
+"score": 0.0
+},
+{
+"id": "w21-snow",
+"v": 3,
+"heard": "Snow.",
+"score": 1.0
+},
+{
+"id": "w21-finished",
+"v": 0,
+"heard": "Ovemished",
+"score": 0.588
+},
+{
+"id": "w21-finished",
+"v": 1,
+"heard": "Ovem Ester",
+"score": 0.0
+},
+{
+"id": "w21-finished",
+"v": 2,
+"heard": "WEMISHED",
+"score": 0.625
+},
+{
+"id": "w21-finished",
+"v": 3,
+"heard": "finished",
+"score": 1.0
+},
+{
+"id": "w21-heard",
+"v": 0,
+"heard": "He heard.",
+"score": 0.667
+},
+{
+"id": "w21-heard",
+"v": 1,
+"heard": "He heard.",
+"score": 0.667
+},
+{
+"id": "w21-heard",
+"v": 2,
+"heard": "He heard.",
+"score": 0.667
+},
+{
+"id": "w21-heard",
+"v": 3,
+"heard": "Heard.",
+"score": 1.0
+},
+{
+"id": "w21-traveled",
+"v": 0,
+"heard": "He traveled.",
+"score": 0.667
+},
+{
+"id": "w21-traveled",
+"v": 1,
+"heard": "He traveled.",
+"score": 0.667
+},
+{
+"id": "w21-traveled",
+"v": 2,
+"heard": "He traveled.",
+"score": 0.667
+},
+{
+"id": "w21-traveled",
+"v": 3,
+"heard": "traveled",
+"score": 1.0
+},
+{
+"id": "w21-abroad",
+"v": 0,
+"heard": "Le Broad",
+"score": 0.0
+},
+{
+"id": "w21-abroad",
+"v": 1,
+"heard": "Le Broad",
+"score": 0.0
+},
+{
+"id": "w21-abroad",
+"v": 2,
+"heard": "LABROID",
+"score": 0.769
+},
+{
+"id": "w21-abroad",
+"v": 3,
+"heard": "abroad.",
+"score": 1.0
+},
+{
+"id": "w21-paid",
+"v": 0,
+"heard": "Paid.",
+"score": 1.0
+},
+{
+"id": "w21-paid",
+"v": 1,
+"heard": "I'm paid.",
+"score": 0.667
+},
+{
+"id": "w21-paid",
+"v": 2,
+"heard": "Paid.",
+"score": 1.0
+},
+{
+"id": "w21-paid",
+"v": 3,
+"heard": "Paid.",
+"score": 1.0
+},
+{
+"id": "w22-visit",
+"v": 0,
+"heard": "Visit.",
+"score": 1.0
+},
+{
+"id": "w22-visit",
+"v": 1,
+"heard": "or visit.",
+"score": 0.667
+},
+{
+"id": "w22-visit",
+"v": 2,
+"heard": "or visit.",
+"score": 0.667
+},
+{
+"id": "w22-visit",
+"v": 3,
+"heard": "Visit",
+"score": 1.0
+},
+{
+"id": "w22-at the café",
+"v": 0,
+"heard": "At the cafe.",
+"score": 0.667
+},
+{
+"id": "w22-at the café",
+"v": 1,
+"heard": "At the cafe.",
+"score": 0.667
+},
+{
+"id": "w22-at the café",
+"v": 2,
+"heard": "At the cafe.",
+"score": 0.667
+},
+{
+"id": "w22-at the café",
+"v": 3,
+"heard": "at the cafe.",
+"score": 0.667
+},
+{
+"id": "w22-at six",
+"v": 0,
+"heard": "I had six.",
+"score": 0.4
+},
+{
+"id": "w22-at six",
+"v": 1,
+"heard": "I had six.",
+"score": 0.4
+},
+{
+"id": "w22-at six",
+"v": 2,
+"heard": "I had six.",
+"score": 0.4
+},
+{
+"id": "w22-at six",
+"v": 3,
+"heard": "I had six.",
+"score": 0.4
+},
+{
+"id": "w22-start",
+"v": 0,
+"heard": "A start.",
+"score": 0.667
+},
+{
+"id": "w22-start",
+"v": 1,
+"heard": "A start.",
+"score": 0.667
+},
+{
+"id": "w22-start",
+"v": 2,
+"heard": "A start.",
+"score": 0.667
+},
+{
+"id": "w22-start",
+"v": 3,
+"heard": "Start",
+"score": 1.0
+},
+{
+"id": "w22-a party",
+"v": 0,
+"heard": "THE PARTY",
+"score": 0.5
+},
+{
+"id": "w22-a party",
+"v": 1,
+"heard": "THE PARTY",
+"score": 0.5
+},
+{
+"id": "w22-a party",
+"v": 2,
+"heard": "The party.",
+"score": 0.5
+},
+{
+"id": "w22-a party",
+"v": 3,
+"heard": "The party.",
+"score": 0.5
+},
+{
+"id": "w22-meet",
+"v": 0,
+"heard": "A meat.",
+"score": 0.0
+},
+{
+"id": "w22-meet",
+"v": 1,
+"heard": "Meat.",
+"score": 0.75
+},
+{
+"id": "w22-meet",
+"v": 2,
+"heard": "Meat.",
+"score": 0.75
+},
+{
+"id": "w22-meet",
+"v": 3,
+"heard": "Meat.",
+"score": 0.75
+},
+{
+"id": "w22-check",
+"v": 0,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w22-check",
+"v": 1,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w22-check",
+"v": 2,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w22-check",
+"v": 3,
+"heard": "Jack.",
+"score": 0.444
+},
+{
+"id": "w23-It's",
+"v": 0,
+"heard": "of it.",
+"score": 0.0
+},
+{
+"id": "w23-It's",
+"v": 1,
+"heard": "of it.",
+"score": 0.0
+},
+{
+"id": "w23-It's",
+"v": 2,
+"heard": "Lids",
+"score": 0.5
+},
+{
+"id": "w23-It's",
+"v": 3,
+"heard": "LIT",
+"score": 0.571
+},
+{
+"id": "w24-Kuwait",
+"v": 0,
+"heard": "Aku Wait",
+"score": 0.0
+},
+{
+"id": "w24-Kuwait",
+"v": 1,
+"heard": "Aku-wait.",
+"score": 0.0
+},
+{
+"id": "w24-Kuwait",
+"v": 2,
+"heard": "Aku Wait",
+"score": 0.0
+},
+{
+"id": "w24-Kuwait",
+"v": 3,
+"heard": "Kuwait",
+"score": 1.0
+},
+{
+"id": "w24-is hotter",
+"v": 0,
+"heard": "is harder.",
+"score": 0.5
+},
+{
+"id": "w24-is hotter",
+"v": 1,
+"heard": "is harder.",
+"score": 0.5
+},
+{
+"id": "w24-is hotter",
+"v": 2,
+"heard": "is harder.",
+"score": 0.5
+},
+{
+"id": "w24-is hotter",
+"v": 3,
+"heard": "is harder.",
+"score": 0.5
+},
+{
+"id": "w24-hotel",
+"v": 0,
+"heard": "A hotel.",
+"score": 0.667
+},
+{
+"id": "w24-hotel",
+"v": 1,
+"heard": "A hotel.",
+"score": 0.667
+},
+{
+"id": "w24-hotel",
+"v": 2,
+"heard": "A hotel.",
+"score": 0.667
+},
+{
+"id": "w24-hotel",
+"v": 3,
+"heard": "A hotel.",
+"score": 0.667
+},
+{
+"id": "w24-in the city",
+"v": 0,
+"heard": "in the theory.",
+"score": 0.667
+},
+{
+"id": "w24-in the city",
+"v": 1,
+"heard": "in the series.",
+"score": 0.667
+},
+{
+"id": "w24-in the city",
+"v": 2,
+"heard": "in the series.",
+"score": 0.667
+},
+{
+"id": "w24-in the city",
+"v": 3,
+"heard": "in the city.",
+"score": 1.0
+},
+{
+"id": "w24-are higher",
+"v": 0,
+"heard": "or higher.",
+"score": 0.5
+},
+{
+"id": "w24-are higher",
+"v": 1,
+"heard": "or higher.",
+"score": 0.5
+},
+{
+"id": "w24-are higher",
+"v": 2,
+"heard": "or higher.",
+"score": 0.5
+},
+{
+"id": "w24-are higher",
+"v": 3,
+"heard": "or higher.",
+"score": 0.5
+},
+{
+"id": "w24-Is",
+"v": 0,
+"heard": "Of is.",
+"score": 0.667
+},
+{
+"id": "w24-Is",
+"v": 1,
+"heard": "Of is.",
+"score": 0.667
+},
+{
+"id": "w24-Is",
+"v": 2,
+"heard": "Oh, he is.",
+"score": 0.5
+},
+{
+"id": "w24-Is",
+"v": 3,
+"heard": "Liz.",
+"score": 0.4
+},
+{
+"id": "w24-is similar to",
+"v": 0,
+"heard": "is similar too.",
+"score": 0.667
+},
+{
+"id": "w24-is similar to",
+"v": 1,
+"heard": "is similar too.",
+"score": 0.667
+},
+{
+"id": "w24-is similar to",
+"v": 2,
+"heard": "is similar too.",
+"score": 0.667
+},
+{
+"id": "w24-is similar to",
+"v": 3,
+"heard": "is similar too.",
+"score": 0.667
+},
+{
+"id": "w24-tea",
+"v": 0,
+"heard": "I'll see you.",
+"score": 0.0
+},
+{
+"id": "w24-tea",
+"v": 1,
+"heard": "I'll see you.",
+"score": 0.0
+},
+{
+"id": "w24-tea",
+"v": 2,
+"heard": "I'll tell you.",
+"score": 0.0
+},
+{
+"id": "w24-tea",
+"v": 3,
+"heard": "T",
+"score": 0.5
+},
+{
+"id": "w24-It's",
+"v": 0,
+"heard": "of it.",
+"score": 0.0
+},
+{
+"id": "w24-It's",
+"v": 1,
+"heard": "of it.",
+"score": 0.0
+},
+{
+"id": "w24-It's",
+"v": 2,
+"heard": "Lids",
+"score": 0.5
+},
+{
+"id": "w24-It's",
+"v": 3,
+"heard": "LIT",
+"score": 0.571
+},
+{
+"id": "w25-work",
+"v": 0,
+"heard": "work",
+"score": 1.0
+},
+{
+"id": "w25-work",
+"v": 1,
+"heard": "work.",
+"score": 1.0
+},
+{
+"id": "w25-work",
+"v": 2,
+"heard": "work",
+"score": 1.0
+},
+{
+"id": "w25-work",
+"v": 3,
+"heard": "work.",
+"score": 1.0
+},
+{
+"id": "w25-so late",
+"v": 0,
+"heard": "I sold late.",
+"score": 0.4
+},
+{
+"id": "w25-so late",
+"v": 1,
+"heard": "I sold late.",
+"score": 0.4
+},
+{
+"id": "w25-so late",
+"v": 2,
+"heard": "I sold late.",
+"score": 0.4
+},
+{
+"id": "w25-so late",
+"v": 3,
+"heard": "So late.",
+"score": 1.0
+},
+{
+"id": "w25-do",
+"v": 0,
+"heard": "Do.",
+"score": 1.0
+},
+{
+"id": "w25-do",
+"v": 1,
+"heard": "Do.",
+"score": 1.0
+},
+{
+"id": "w25-do",
+"v": 2,
+"heard": "ado.",
+"score": 0.8
+},
+{
+"id": "w25-do",
+"v": 3,
+"heard": "Do.",
+"score": 1.0
+},
+{
+"id": "w25-Try to",
+"v": 0,
+"heard": "Try to.",
+"score": 1.0
+},
+{
+"id": "w25-Try to",
+"v": 1,
+"heard": "Try too.",
+"score": 0.5
+},
+{
+"id": "w25-Try to",
+"v": 2,
+"heard": "Try to.",
+"score": 1.0
+},
+{
+"id": "w25-Try to",
+"v": 3,
+"heard": "Try to.",
+"score": 1.0
+},
+{
+"id": "w25-is",
+"v": 0,
+"heard": "Of is.",
+"score": 0.667
+},
+{
+"id": "w25-is",
+"v": 1,
+"heard": "Of is.",
+"score": 0.667
+},
+{
+"id": "w25-is",
+"v": 2,
+"heard": "Oh, he is.",
+"score": 0.5
+},
+{
+"id": "w25-is",
+"v": 3,
+"heard": "Liz.",
+"score": 0.4
+},
+{
+"id": "w25-Take",
+"v": 0,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w25-Take",
+"v": 1,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w25-Take",
+"v": 2,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w25-Take",
+"v": 3,
+"heard": "Take.",
+"score": 1.0
+},
+{
+"id": "w25-an umbrella",
+"v": 0,
+"heard": "Ten Umbrella",
+"score": 0.5
+},
+{
+"id": "w25-an umbrella",
+"v": 1,
+"heard": "See an umbrella.",
+"score": 0.8
+},
+{
+"id": "w25-an umbrella",
+"v": 2,
+"heard": "It's an umbrella.",
+"score": 0.8
+},
+{
+"id": "w25-an umbrella",
+"v": 3,
+"heard": "an umbrella.",
+"score": 1.0
+},
+{
+"id": "w25-eating",
+"v": 0,
+"heard": "Yee-ring",
+"score": 0.0
+},
+{
+"id": "w25-eating",
+"v": 1,
+"heard": "Gee-ring.",
+"score": 0.0
+},
+{
+"id": "w25-eating",
+"v": 2,
+"heard": "Yee-ring.",
+"score": 0.0
+},
+{
+"id": "w25-eating",
+"v": 3,
+"heard": "Yee-ring.",
+"score": 0.0
+},
+{
+"id": "s26-20",
+"v": 0,
+"heard": "I didn't use the mini bar.",
+"score": 0.727
+},
+{
+"id": "s26-20",
+"v": 1,
+"heard": "I didn't use the minibar.",
+"score": 1.0
+},
+{
+"id": "w26-under the name Kamal",
+"v": 0,
+"heard": "under the name CAMEL.",
+"score": 0.75
+},
+{
+"id": "w26-under the name Kamal",
+"v": 1,
+"heard": "under the name CAMEL.",
+"score": 0.75
+},
+{
+"id": "w26-under the name Kamal",
+"v": 2,
+"heard": "under the name CAMEL.",
+"score": 0.75
+},
+{
+"id": "w26-under the name Kamal",
+"v": 3,
+"heard": "under the name CAMEL.",
+"score": 0.75
+},
+{
+"id": "w26-for three nights",
+"v": 0,
+"heard": "for three nights.",
+"score": 1.0
+},
+{
+"id": "w26-for three nights",
+"v": 1,
+"heard": "for three nights.",
+"score": 1.0
+},
+{
+"id": "w26-for three nights",
+"v": 2,
+"heard": "for three nights.",
+"score": 1.0
+},
+{
+"id": "w26-for three nights",
+"v": 3,
+"heard": "for three nights.",
+"score": 1.0
+},
+{
+"id": "w26-send someone",
+"v": 0,
+"heard": "Ascend someone.",
+"score": 0.5
+},
+{
+"id": "w26-send someone",
+"v": 1,
+"heard": "Ascend someone.",
+"score": 0.5
+},
+{
+"id": "w26-send someone",
+"v": 2,
+"heard": "Ascend someone.",
+"score": 0.5
+},
+{
+"id": "w26-send someone",
+"v": 3,
+"heard": "Send someone.",
+"score": 1.0
+},
+{
+"id": "w26-to fix it",
+"v": 0,
+"heard": "to fix it.",
+"score": 1.0
+},
+{
+"id": "w26-to fix it",
+"v": 1,
+"heard": "to fix it.",
+"score": 1.0
+},
+{
+"id": "w26-to fix it",
+"v": 2,
+"heard": "...to fix it.",
+"score": 1.0
+},
+{
+"id": "w26-to fix it",
+"v": 3,
+"heard": "to fix it.",
+"score": 1.0
+},
+{
+"id": "w26-change",
+"v": 0,
+"heard": "A change.",
+"score": 0.667
+},
+{
+"id": "w26-change",
+"v": 1,
+"heard": "A change.",
+"score": 0.667
+},
+{
+"id": "w26-change",
+"v": 2,
+"heard": "change",
+"score": 1.0
+},
+{
+"id": "w26-change",
+"v": 3,
+"heard": "Change",
+"score": 1.0
+},
+{
+"id": "w26-at six",
+"v": 0,
+"heard": "I had six.",
+"score": 0.4
+},
+{
+"id": "w26-at six",
+"v": 1,
+"heard": "I had six.",
+"score": 0.4
+},
+{
+"id": "w26-at six",
+"v": 2,
+"heard": "I had six.",
+"score": 0.4
+},
+{
+"id": "w26-at six",
+"v": 3,
+"heard": "I had six.",
+"score": 0.4
+},
+{
+"id": "w26-the minibar",
+"v": 0,
+"heard": "The mini bar",
+"score": 0.4
+},
+{
+"id": "w26-the minibar",
+"v": 1,
+"heard": "The mini bar.",
+"score": 0.4
+},
+{
+"id": "w26-the minibar",
+"v": 2,
+"heard": "The mini bar.",
+"score": 0.4
+},
+{
+"id": "w26-the minibar",
+"v": 3,
+"heard": "The Mini Bar",
+"score": 0.4
+},
+{
+"id": "w27-spicy",
+"v": 0,
+"heard": "Spicy",
+"score": 1.0
+},
+{
+"id": "w27-spicy",
+"v": 1,
+"heard": "A spicy.",
+"score": 0.667
+},
+{
+"id": "w27-spicy",
+"v": 2,
+"heard": "A SPICY",
+"score": 0.667
+},
+{
+"id": "w27-spicy",
+"v": 3,
+"heard": "Spicy.",
+"score": 1.0
+},
+{
+"id": "w27-for thirty minutes",
+"v": 0,
+"heard": "for 30 minutes.",
+"score": 0.667
+},
+{
+"id": "w27-for thirty minutes",
+"v": 1,
+"heard": "for 30 minutes.",
+"score": 0.667
+},
+{
+"id": "w27-for thirty minutes",
+"v": 2,
+"heard": "before 30 minutes.",
+"score": 0.333
+},
+{
+"id": "w27-for thirty minutes",
+"v": 3,
+"heard": "for 30 minutes.",
+"score": 0.667
+},
+{
+"id": "w27-check",
+"v": 0,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w27-check",
+"v": 1,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w27-check",
+"v": 2,
+"heard": "Check",
+"score": 1.0
+},
+{
+"id": "w27-check",
+"v": 3,
+"heard": "Jack.",
+"score": 0.444
+},
+{
+"id": "w27-our order",
+"v": 0,
+"heard": "Tower Order",
+"score": 0.5
+},
+{
+"id": "w27-our order",
+"v": 1,
+"heard": "Tower Order",
+"score": 0.5
+},
+{
+"id": "w27-our order",
+"v": 2,
+"heard": "Tower Order",
+"score": 0.5
+},
+{
+"id": "w27-our order",
+"v": 3,
+"heard": "our order.",
+"score": 1.0
+},
+{
+"id": "s28-22",
+"v": 0,
+"heard": "I feel a bit air sick.",
+"score": 0.727
+},
+{
+"id": "s28-22",
+"v": 1,
+"heard": "I feel a bit air sick.",
+"score": 0.727
+},
+{
+"id": "w28-for Emirates",
+"v": 0,
+"heard": "before emirates.",
+"score": 0.5
+},
+{
+"id": "w28-for Emirates",
+"v": 1,
+"heard": "before emirates.",
+"score": 0.5
+},
+{
+"id": "w28-for Emirates",
+"v": 2,
+"heard": "before Ameraids.",
+"score": 0.0
+},
+{
+"id": "w28-for Emirates",
+"v": 3,
+"heard": "for Emirates.",
+"score": 1.0
+},
+{
+"id": "w28-report",
+"v": 0,
+"heard": "Report",
+"score": 1.0
+},
+{
+"id": "w28-report",
+"v": 1,
+"heard": "Report.",
+"score": 1.0
+},
+{
+"id": "w28-report",
+"v": 2,
+"heard": "Report.",
+"score": 1.0
+},
+{
+"id": "w28-report",
+"v": 3,
+"heard": "Report.",
+"score": 1.0
+},
+{
+"id": "w28-starts",
+"v": 0,
+"heard": "A start.",
+"score": 0.0
+},
+{
+"id": "w28-starts",
+"v": 1,
+"heard": "He starts.",
+"score": 0.667
+},
+{
+"id": "w28-starts",
+"v": 2,
+"heard": "It starts.",
+"score": 0.667
+},
+{
+"id": "w28-starts",
+"v": 3,
+"heard": "It starts.",
+"score": 0.667
+},
+{
+"id": "w28-a bit airsick",
+"v": 0,
+"heard": "A bit air sick.",
+"score": 0.571
+},
+{
+"id": "w28-a bit airsick",
+"v": 1,
+"heard": "A bit air sick.",
+"score": 0.571
+},
+{
+"id": "w28-a bit airsick",
+"v": 2,
+"heard": "A bit air sick.",
+"score": 0.571
+},
+{
+"id": "w28-a bit airsick",
+"v": 3,
+"heard": "A bit air sick.",
+"score": 0.571
+},
+{
+"id": "w28-in twenty minutes",
+"v": 0,
+"heard": "in 20 minutes.",
+"score": 0.667
+},
+{
+"id": "w28-in twenty minutes",
+"v": 1,
+"heard": "in 20 minutes.",
+"score": 0.667
+},
+{
+"id": "w28-in twenty minutes",
+"v": 2,
+"heard": "in 20 minutes.",
+"score": 0.667
+},
+{
+"id": "w28-in twenty minutes",
+"v": 3,
+"heard": "in 20 minutes.",
+"score": 0.667
+},
+{
+"id": "w29-furnished",
+"v": 0,
+"heard": "Varnished.",
+"score": 0.778
+},
+{
+"id": "w29-furnished",
+"v": 1,
+"heard": "VERNISHED",
+"score": 0.778
+},
+{
+"id": "w29-furnished",
+"v": 2,
+"heard": "VERNISHED",
+"score": 0.778
+},
+{
+"id": "w29-furnished",
+"v": 3,
+"heard": "Varnished.",
+"score": 0.778
+},
+{
+"id": "w29-today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w29-today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w29-today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w29-today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w29-quiet",
+"v": 0,
+"heard": "Be quiet.",
+"score": 0.667
+},
+{
+"id": "w29-quiet",
+"v": 1,
+"heard": "Be quiet.",
+"score": 0.667
+},
+{
+"id": "w29-quiet",
+"v": 2,
+"heard": "Be quiet.",
+"score": 0.667
+},
+{
+"id": "w29-quiet",
+"v": 3,
+"heard": "Quiet.",
+"score": 1.0
+},
+{
+"id": "w29-Are pets",
+"v": 0,
+"heard": "our pets.",
+"score": 0.5
+},
+{
+"id": "w29-Are pets",
+"v": 1,
+"heard": "are pets.",
+"score": 1.0
+},
+{
+"id": "w29-Are pets",
+"v": 2,
+"heard": "our pets.",
+"score": 0.5
+},
+{
+"id": "w29-Are pets",
+"v": 3,
+"heard": "are pets.",
+"score": 1.0
+},
+{
+"id": "s30-3",
+"v": 0,
+"heard": "I'd like to deposit 500 dinars.",
+"score": 0.769
+},
+{
+"id": "s30-3",
+"v": 1,
+"heard": "I'd like to deposit 500 dinars.",
+"score": 0.769
+},
+{
+"id": "w30-a bank account",
+"v": 0,
+"heard": "Le Bank Account",
+"score": 0.667
+},
+{
+"id": "w30-a bank account",
+"v": 1,
+"heard": "Le Bank Account",
+"score": 0.667
+},
+{
+"id": "w30-a bank account",
+"v": 2,
+"heard": "Le Bank Account.",
+"score": 0.667
+},
+{
+"id": "w30-a bank account",
+"v": 3,
+"heard": "A bank account.",
+"score": 1.0
+},
+{
+"id": "w30-five hundred dinars",
+"v": 0,
+"heard": "500 dinars",
+"score": 0.4
+},
+{
+"id": "w30-five hundred dinars",
+"v": 1,
+"heard": "500 DNRs.",
+"score": 0.0
+},
+{
+"id": "w30-five hundred dinars",
+"v": 2,
+"heard": "500 dinars.",
+"score": 0.4
+},
+{
+"id": "w30-five hundred dinars",
+"v": 3,
+"heard": "500 dinars.",
+"score": 0.4
+},
+{
+"id": "w30-today",
+"v": 0,
+"heard": "today",
+"score": 1.0
+},
+{
+"id": "w30-today",
+"v": 1,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w30-today",
+"v": 2,
+"heard": "Or today?",
+"score": 0.667
+},
+{
+"id": "w30-today",
+"v": 3,
+"heard": "today.",
+"score": 1.0
+},
+{
+"id": "w30-a fee",
+"v": 0,
+"heard": "A fee.",
+"score": 1.0
+},
+{
+"id": "w30-a fee",
+"v": 1,
+"heard": "A fee.",
+"score": 1.0
+},
+{
+"id": "w30-a fee",
+"v": 2,
+"heard": "Afi",
+"score": 0.0
+},
+{
+"id": "w30-a fee",
+"v": 3,
+"heard": "A fee.",
+"score": 1.0
+},
+{
+"id": "w30-a loan",
+"v": 0,
+"heard": "Alone.",
+"score": 0.0
+},
+{
+"id": "w30-a loan",
+"v": 1,
+"heard": "Alone.",
+"score": 0.0
+},
+{
+"id": "w30-a loan",
+"v": 2,
+"heard": "Alone.",
+"score": 0.0
+},
+{
+"id": "w30-a loan",
+"v": 3,
+"heard": "Alone",
+"score": 0.0
+},
+{
+"id": "w30-a new chequebook",
+"v": 0,
+"heard": "A new checkbook.",
+"score": 0.667
+},
+{
+"id": "w30-a new chequebook",
+"v": 1,
+"heard": "A new checkbook.",
+"score": 0.667
+},
+{
+"id": "w30-a new chequebook",
+"v": 2,
+"heard": "A new checkbook.",
+"score": 0.667
+},
+{
+"id": "w30-a new chequebook",
+"v": 3,
+"heard": "A new checkbook.",
+"score": 0.667
+},
+{
+"id": "s31-7",
+"v": 0,
+"heard": "I'm well organized and hard working.",
+"score": 0.727
+},
+{
+"id": "s31-7",
+"v": 1,
+"heard": "I'm well organized and hard working.",
+"score": 0.727
+},
+{
+"id": "s31-23",
+"v": 0,
+"heard": "I reduced costs by 15%.",
+"score": 0.727
+},
+{
+"id": "s31-23",
+"v": 1,
+"heard": "I reduced costs by 15%.",
+"score": 0.727
+},
+{
+"id": "w31-I'm",
+"v": 0,
+"heard": "Lime",
+"score": 0.571
+},
+{
+"id": "w31-I'm",
+"v": 1,
+"heard": "Lime",
+"score": 0.571
+},
+{
+"id": "w31-I'm",
+"v": 2,
+"heard": "LIME",
+"score": 0.571
+},
+{
+"id": "w31-I'm",
+"v": 3,
+"heard": "Lime",
+"score": 0.571
+},
+{
+"id": "w31-and hardworking",
+"v": 0,
+"heard": "and hard working.",
+"score": 0.4
+},
+{
+"id": "w31-and hardworking",
+"v": 1,
+"heard": "and hard working.",
+"score": 0.4
+},
+{
+"id": "w31-and hardworking",
+"v": 2,
+"heard": "and hard-working.",
+"score": 0.4
+},
+{
+"id": "w31-and hardworking",
+"v": 3,
+"heard": "and hard working.",
+"score": 0.4
+},
+{
+"id": "w31-leave",
+"v": 0,
+"heard": "Leave.",
+"score": 1.0
+},
+{
+"id": "w31-leave",
+"v": 1,
+"heard": "Leave.",
+"score": 1.0
+},
+{
+"id": "w31-leave",
+"v": 2,
+"heard": "Leave.",
+"score": 1.0
+},
+{
+"id": "w31-leave",
+"v": 3,
+"heard": "Leave.",
+"score": 1.0
+},
+{
+"id": "w31-use",
+"v": 0,
+"heard": "I use.",
+"score": 0.667
+},
+{
+"id": "w31-use",
+"v": 1,
+"heard": "I use.",
+"score": 0.667
+},
+{
+"id": "w31-use",
+"v": 2,
+"heard": "I use.",
+"score": 0.667
+},
+{
+"id": "w31-use",
+"v": 3,
+"heard": "Use.",
+"score": 1.0
+},
+{
+"id": "w31-for us",
+"v": 0,
+"heard": "before us.",
+"score": 0.5
+},
+{
+"id": "w31-for us",
+"v": 1,
+"heard": "before us.",
+"score": 0.5
+},
+{
+"id": "w31-for us",
+"v": 2,
+"heard": "before us.",
+"score": 0.5
+},
+{
+"id": "w31-for us",
+"v": 3,
+"heard": "for us.",
+"score": 1.0
+},
+{
+"id": "w31-costs",
+"v": 0,
+"heard": "in cost.",
+"score": 0.0
+},
+{
+"id": "w31-costs",
+"v": 1,
+"heard": "It costs.",
+"score": 0.667
+},
+{
+"id": "w31-costs",
+"v": 2,
+"heard": "in cost.",
+"score": 0.0
+},
+{
+"id": "w31-costs",
+"v": 3,
+"heard": "Cost.",
+"score": 0.889
+},
+{
+"id": "w31-by fifteen percent",
+"v": 0,
+"heard": "by 15 percent.",
+"score": 0.667
+},
+{
+"id": "w31-by fifteen percent",
+"v": 1,
+"heard": "by 15%.",
+"score": 0.4
+},
+{
+"id": "w31-by fifteen percent",
+"v": 2,
+"heard": "by 15 percent.",
+"score": 0.667
+},
+{
+"id": "w31-by fifteen percent",
+"v": 3,
+"heard": "by 15 percent.",
+"score": 0.667
+},
+{
+"id": "w32-shows",
+"v": 0,
+"heard": "It shows.",
+"score": 0.667
+},
+{
+"id": "w32-shows",
+"v": 1,
+"heard": "It shows.",
+"score": 0.667
+},
+{
+"id": "w32-shows",
+"v": 2,
+"heard": "It shows.",
+"score": 0.667
+},
+{
+"id": "w32-shows",
+"v": 3,
+"heard": "It shows.",
+"score": 0.667
+},
+{
+"id": "w32-have",
+"v": 0,
+"heard": "You have.",
+"score": 0.667
+},
+{
+"id": "w32-have",
+"v": 1,
+"heard": "You have.",
+"score": 0.667
+},
+{
+"id": "w32-have",
+"v": 2,
+"heard": "You have.",
+"score": 0.667
+},
+{
+"id": "w32-have",
+"v": 3,
+"heard": "Have.",
+"score": 1.0
+},
+{
+"id": "w32-finish",
+"v": 0,
+"heard": "or vemeshu",
+"score": 0.0
+},
+{
+"id": "w32-finish",
+"v": 1,
+"heard": "I love you",
+"score": 0.0
+},
+{
+"id": "w32-finish",
+"v": 2,
+"heard": "Or them as you?",
+"score": 0.0
+},
+{
+"id": "w32-finish",
+"v": 3,
+"heard": "Venice",
+"score": 0.333
+},
+{
+"id": "w33-I am writing to",
+"v": 0,
+"heard": "I am rioting too.",
+"score": 0.5
+},
+{
+"id": "w33-I am writing to",
+"v": 1,
+"heard": "I am rioting too.",
+"score": 0.5
+},
+{
+"id": "w33-I am writing to",
+"v": 2,
+"heard": "I am rioting too.",
+"score": 0.5
+},
+{
+"id": "w33-I am writing to",
+"v": 3,
+"heard": "I am rioting too.",
+"score": 0.5
+},
+{
+"id": "w33-confirm",
+"v": 0,
+"heard": "It can firm.",
+"score": 0.0
+},
+{
+"id": "w33-confirm",
+"v": 1,
+"heard": "It can firm.",
+"score": 0.0
+},
+{
+"id": "w33-confirm",
+"v": 2,
+"heard": "It can firm.",
+"score": 0.0
+},
+{
+"id": "w33-confirm",
+"v": 3,
+"heard": "Confirm.",
+"score": 1.0
+},
+{
+"id": "w33-to contact me",
+"v": 0,
+"heard": "to contact me.",
+"score": 1.0
+},
+{
+"id": "w33-to contact me",
+"v": 1,
+"heard": "to contact me.",
+"score": 1.0
+},
+{
+"id": "w33-to contact me",
+"v": 2,
+"heard": "So contact me.",
+"score": 0.667
+},
+{
+"id": "w33-to contact me",
+"v": 3,
+"heard": "To contact me.",
+"score": 1.0
+},
+{
+"id": "w33-accept",
+"v": 0,
+"heard": "I accept.",
+"score": 0.667
+},
+{
+"id": "w33-accept",
+"v": 1,
+"heard": "I accept.",
+"score": 0.667
+},
+{
+"id": "w33-accept",
+"v": 2,
+"heard": "I accept.",
+"score": 0.667
+},
+{
+"id": "w33-accept",
+"v": 3,
+"heard": "I accept.",
+"score": 0.667
+},
+{
+"id": "w33-your order",
+"v": 0,
+"heard": "Your order.",
+"score": 1.0
+},
+{
+"id": "w33-your order",
+"v": 1,
+"heard": "Your order.",
+"score": 1.0
+},
+{
+"id": "w33-your order",
+"v": 2,
+"heard": "Your order.",
+"score": 1.0
+},
+{
+"id": "w33-your order",
+"v": 3,
+"heard": "your order.",
+"score": 1.0
+},
+{
+"id": "w34-Your price",
+"v": 0,
+"heard": "Your prize.",
+"score": 0.5
+},
+{
+"id": "w34-Your price",
+"v": 1,
+"heard": "your prize.",
+"score": 0.5
+},
+{
+"id": "w34-Your price",
+"v": 2,
+"heard": "Your prize.",
+"score": 0.5
+},
+{
+"id": "w34-Your price",
+"v": 3,
+"heard": "your price.",
+"score": 1.0
+},
+{
+"id": "w34-put it",
+"v": 0,
+"heard": "Put it.",
+"score": 1.0
+},
+{
+"id": "w34-put it",
+"v": 1,
+"heard": "Put it.",
+"score": 1.0
+},
+{
+"id": "w34-put it",
+"v": 2,
+"heard": "Put it.",
+"score": 1.0
+},
+{
+"id": "w34-put it",
+"v": 3,
+"heard": "Put it.",
+"score": 1.0
+},
+{
+"id": "w34-than price",
+"v": 0,
+"heard": "then price.",
+"score": 0.5
+},
+{
+"id": "w34-than price",
+"v": 1,
+"heard": "then price.",
+"score": 0.5
+},
+{
+"id": "w34-than price",
+"v": 2,
+"heard": "then price.",
+"score": 0.5
+},
+{
+"id": "w34-than price",
+"v": 3,
+"heard": "than price.",
+"score": 1.0
+},
+{
+"id": "w34-for us",
+"v": 0,
+"heard": "before us.",
+"score": 0.5
+},
+{
+"id": "w34-for us",
+"v": 1,
+"heard": "before us.",
+"score": 0.5
+},
+{
+"id": "w34-for us",
+"v": 2,
+"heard": "before us.",
+"score": 0.5
+},
+{
+"id": "w34-for us",
+"v": 3,
+"heard": "for us.",
+"score": 1.0
+},
+{
+"id": "w36-you'll pass",
+"v": 0,
+"heard": "You'll pass.",
+"score": 1.0
+},
+{
+"id": "w36-you'll pass",
+"v": 1,
+"heard": "You'll pass.",
+"score": 1.0
+},
+{
+"id": "w36-you'll pass",
+"v": 2,
+"heard": "You'll pass.",
+"score": 1.0
+},
+{
+"id": "w36-you'll pass",
+"v": 3,
+"heard": "You'll pass.",
+"score": 1.0
+},
+{
+"id": "w36-you need me",
+"v": 0,
+"heard": "Unite me.",
+"score": 0.4
+},
+{
+"id": "w36-you need me",
+"v": 1,
+"heard": "Unite me.",
+"score": 0.4
+},
+{
+"id": "w36-you need me",
+"v": 2,
+"heard": "Unite me.",
+"score": 0.4
+},
+{
+"id": "w36-you need me",
+"v": 3,
+"heard": "You need me.",
+"score": 1.0
+},
+{
+"id": "w36-If I won",
+"v": 0,
+"heard": "JIF I-1",
+"score": 0.333
+},
+{
+"id": "w36-If I won",
+"v": 1,
+"heard": "JIF I won.",
+"score": 0.667
+},
+{
+"id": "w36-If I won",
+"v": 2,
+"heard": "GIF I won.",
+"score": 0.667
+},
+{
+"id": "w36-If I won",
+"v": 3,
+"heard": "If I won.",
+"score": 1.0
+},
+{
+"id": "w36-a house",
+"v": 0,
+"heard": "The House",
+"score": 0.5
+},
+{
+"id": "w36-a house",
+"v": 1,
+"heard": "The House",
+"score": 0.5
+},
+{
+"id": "w36-a house",
+"v": 2,
+"heard": "Your house.",
+"score": 0.5
+},
+{
+"id": "w36-a house",
+"v": 3,
+"heard": "A house.",
+"score": 1.0
+},
+{
+"id": "w37-when the shipment",
+"v": 0,
+"heard": "when the ship meant.",
+"score": 0.571
+},
+{
+"id": "w37-when the shipment",
+"v": 1,
+"heard": "when the ship meant.",
+"score": 0.571
+},
+{
+"id": "w37-when the shipment",
+"v": 2,
+"heard": "when the ship meant.",
+"score": 0.571
+},
+{
+"id": "w37-when the shipment",
+"v": 3,
+"heard": "when the ship mint.",
+"score": 0.571
+},
+{
+"id": "w38-the lights",
+"v": 0,
+"heard": "The light.",
+"score": 0.5
+},
+{
+"id": "w38-the lights",
+"v": 1,
+"heard": "the lights",
+"score": 1.0
+},
+{
+"id": "w38-the lights",
+"v": 2,
+"heard": "The Light",
+"score": 0.5
+},
+{
+"id": "w38-the lights",
+"v": 3,
+"heard": "the lights",
+"score": 1.0
+},
+{
+"id": "w38-fill out",
+"v": 0,
+"heard": "Phil out.",
+"score": 0.5
+},
+{
+"id": "w38-fill out",
+"v": 1,
+"heard": "Phil out.",
+"score": 0.5
+},
+{
+"id": "w38-fill out",
+"v": 2,
+"heard": "You fill out.",
+"score": 0.8
+},
+{
+"id": "w38-fill out",
+"v": 3,
+"heard": "Fill out.",
+"score": 1.0
+},
+{
+"id": "w38-at ten",
+"v": 0,
+"heard": "That's him.",
+"score": 0.0
+},
+{
+"id": "w38-at ten",
+"v": 1,
+"heard": "I had ten.",
+"score": 0.4
+},
+{
+"id": "w38-at ten",
+"v": 2,
+"heard": "I got 10.",
+"score": 0.4
+},
+{
+"id": "w38-at ten",
+"v": 3,
+"heard": "I had ten.",
+"score": 0.4
+},
+{
+"id": "w38-on time",
+"v": 0,
+"heard": "Long time.",
+"score": 0.5
+},
+{
+"id": "w38-on time",
+"v": 1,
+"heard": "long time",
+"score": 0.5
+},
+{
+"id": "w38-on time",
+"v": 2,
+"heard": "Long time.",
+"score": 0.5
+},
+{
+"id": "w38-on time",
+"v": 3,
+"heard": "on time.",
+"score": 1.0
+},
+{
+"id": "w39-no gain",
+"v": 0,
+"heard": "No gain.",
+"score": 1.0
+},
+{
+"id": "w39-no gain",
+"v": 1,
+"heard": "No game.",
+"score": 0.5
+},
+{
+"id": "w39-no gain",
+"v": 2,
+"heard": "No game.",
+"score": 0.5
+},
+{
+"id": "w39-no gain",
+"v": 3,
+"heard": "No game.",
+"score": 0.5
+},
+{
+"id": "s40-1",
+"v": 0,
+"heard": "I thought it was your weekend.",
+"score": 0.6
+},
+{
+"id": "s40-1",
+"v": 1,
+"heard": "How was your weekend?",
+"score": 1.0
+},
+{
+"id": "w40-Suddenly",
+"v": 0,
+"heard": "Suddenly...",
+"score": 1.0
+},
+{
+"id": "w40-Suddenly",
+"v": 1,
+"heard": "I suddenly",
+"score": 0.667
+},
+{
+"id": "w40-Suddenly",
+"v": 2,
+"heard": "A sudden lean.",
+"score": 0.0
+},
+{
+"id": "w40-Suddenly",
+"v": 3,
+"heard": "Suddenly...",
+"score": 1.0
+},
+{
+"id": "w40-the lights",
+"v": 0,
+"heard": "The light.",
+"score": 0.5
+},
+{
+"id": "w40-the lights",
+"v": 1,
+"heard": "the lights",
+"score": 1.0
+},
+{
+"id": "w40-the lights",
+"v": 2,
+"heard": "The Light",
+"score": 0.5
+},
+{
+"id": "w40-the lights",
+"v": 3,
+"heard": "the lights",
+"score": 1.0
+}
+]
