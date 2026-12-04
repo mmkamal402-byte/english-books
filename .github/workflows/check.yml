@@ -2,22 +2,26 @@ name: Check English audio
 on:
   push:
     branches: [audio-check]
+concurrency:
+  group: audio-check
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 200
+    strategy:
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/checkout@v4
-        with: { ref: gh-pages, path: site }
       - uses: actions/setup-python@v5
         with: { python-version: '3.11' }
       - run: pip install faster-whisper==1.2.1
-      - run: python check2.py
-      - name: Publish report
+      - run: python check2.py ${{ matrix.shard }} 8
+      - name: Publish shard
         run: |
-          mkdir -p /tmp/r && cp result-*.json /tmp/r/ && cd /tmp/r
-          git init -q -b audio-report && git config user.name gha && git config user.email gha@users.noreply.github.com
-          git add -A && git commit -qm report && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" audio-report
+          mkdir -p /tmp/r && cp result-cands-*.json /tmp/r/ && cd /tmp/r
+          git init -q -b r && git config user.name gha && git config user.email gha@users.noreply.github.com
+          git add -A && git commit -qm report && git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" r:audio-report-${{ matrix.shard }}
