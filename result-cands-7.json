@@ -1,0 +1,122 @@
+[
+{
+"id": "w1-Ali",
+"v": 13,
+"heard": "Ollie",
+"score": 0.5
+},
+{
+"id": "w2-Add",
+"v": 13,
+"heard": "Nyehb.",
+"score": 0.0
+},
+{
+"id": "w4-early",
+"v": 13,
+"heard": "Early",
+"score": 1.0
+},
+{
+"id": "w7-a sale",
+"v": 13,
+"heard": "A sale.",
+"score": 1.0
+},
+{
+"id": "w11-finish",
+"v": 13,
+"heard": "Oveneshu",
+"score": 0.429
+},
+{
+"id": "w14-half",
+"v": 13,
+"heard": "We have.",
+"score": 0.0
+},
+{
+"id": "w16-weighs",
+"v": 13,
+"heard": "Waze.",
+"score": 0.4
+},
+{
+"id": "w19-some juice",
+"v": 13,
+"heard": "Some Jews",
+"score": 0.5
+},
+{
+"id": "w25-eating",
+"v": 13,
+"heard": "are eithering",
+"score": 0.0
+},
+{
+"id": "w31-I'm",
+"v": 13,
+"heard": "Lime.",
+"score": 0.571
+},
+{
+"id": "w4-to bed",
+"v": 13,
+"heard": "Too bad",
+"score": 0.0
+},
+{
+"id": "w6-It is",
+"v": 13,
+"heard": "Here is",
+"score": 0.5
+},
+{
+"id": "w6-is fifty",
+"v": 13,
+"heard": "Or is fifty?",
+"score": 0.8
+},
+{
+"id": "w11-seat",
+"v": 13,
+"heard": "Asit",
+"score": 0.5
+},
+{
+"id": "w32-finish",
+"v": 13,
+"heard": "Oveneshu",
+"score": 0.429
+},
+{
+"id": "w2-tea",
+"v": 13,
+"heard": "A T",
+"score": 0.0
+},
+{
+"id": "w16-took",
+"v": 11,
+"heard": "talk",
+"score": 0.5
+},
+{
+"id": "w19-week",
+"v": 11,
+"heard": "weak.",
+"score": 0.75
+},
+{
+"id": "w22-meet",
+"v": 11,
+"heard": "meat",
+"score": 0.75
+},
+{
+"id": "w24-is hotter",
+"v": 11,
+"heard": "is harder.",
+"score": 0.5
+}
+]
