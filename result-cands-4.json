@@ -1,0 +1,128 @@
+[
+{
+"id": "w1-Ali",
+"v": 10,
+"heard": "Ollie",
+"score": 0.5
+},
+{
+"id": "w2-Add",
+"v": 10,
+"heard": "Yeah",
+"score": 0.286
+},
+{
+"id": "w4-early",
+"v": 10,
+"heard": "Burly",
+"score": 0.6
+},
+{
+"id": "w7-a sale",
+"v": 10,
+"heard": "I sail.",
+"score": 0.0
+},
+{
+"id": "w11-finish",
+"v": 10,
+"heard": "Ovemeshu",
+"score": 0.286
+},
+{
+"id": "w14-half",
+"v": 10,
+"heard": "You have.",
+"score": 0.0
+},
+{
+"id": "w16-weighs",
+"v": 10,
+"heard": "ways",
+"score": 0.4
+},
+{
+"id": "w19-some juice",
+"v": 10,
+"heard": "Assamjews",
+"score": 0.0
+},
+{
+"id": "w25-eating",
+"v": 10,
+"heard": "Yee-ring",
+"score": 0.0
+},
+{
+"id": "w31-I'm",
+"v": 10,
+"heard": "Lime",
+"score": 0.571
+},
+{
+"id": "w4-to bed",
+"v": 10,
+"heard": "to bad.",
+"score": 0.5
+},
+{
+"id": "w6-It is",
+"v": 10,
+"heard": "We are is",
+"score": 0.4
+},
+{
+"id": "w6-is fifty",
+"v": 10,
+"heard": "Liz 15",
+"score": 0.0
+},
+{
+"id": "w11-seat",
+"v": 10,
+"heard": "Aswita",
+"score": 0.4
+},
+{
+"id": "w32-finish",
+"v": 10,
+"heard": "Ovemeshu",
+"score": 0.286
+},
+{
+"id": "w2-tea",
+"v": 10,
+"heard": "I'll see you.",
+"score": 0.0
+},
+{
+"id": "s14-4",
+"v": 10,
+"heard": "I fix the mistake.",
+"score": 0.75
+},
+{
+"id": "w19-early",
+"v": 12,
+"heard": "Burly",
+"score": 0.6
+},
+{
+"id": "w21-seen",
+"v": 12,
+"heard": "Aseem",
+"score": 0.667
+},
+{
+"id": "w23-It's",
+"v": 12,
+"heard": "of it.",
+"score": 0.0
+},
+{
+"id": "w24-tea",
+"v": 12,
+"heard": "I'll see you.",
+"score": 0.0
+}
+]
