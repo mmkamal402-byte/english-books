@@ -17,6 +17,8 @@ import android.provider.MediaStore;
 import android.speech.RecognitionListener;
 import android.speech.RecognizerIntent;
 import android.speech.SpeechRecognizer;
+import android.speech.tts.TextToSpeech;
+import android.speech.tts.UtteranceProgressListener;
 import android.util.Base64;
 import android.view.View;
 import android.webkit.JavascriptInterface;
@@ -47,6 +49,7 @@ import java.io.File;
 import java.io.FileOutputStream;
 import java.io.OutputStream;
 import java.util.ArrayList;
+import java.util.Locale;
 
 public class MainActivity extends ComponentActivity {
     private static final String HOST = "appassets.androidplatform.net";
@@ -54,6 +57,8 @@ public class MainActivity extends ComponentActivity {
 
     private WebView web;
     private SpeechRecognizer recognizer;
+    private TextToSpeech tts;
+    private boolean ttsReady = false;
     private ValueCallback<Uri[]> fileCallback;
     private ActivityResultLauncher<String> micPermission;
     private ActivityResultLauncher<Intent> filePicker;
@@ -134,6 +139,19 @@ public class MainActivity extends ComponentActivity {
 
         web.addJavascriptInterface(new AppBridge(), "AndroidApp");
         web.addJavascriptInterface(new AsrBridge(), "AndroidASR");
+        web.addJavascriptInterface(new TtsBridge(), "AndroidTTS");
+        tts = new TextToSpeech(this, status -> {
+            if (status == TextToSpeech.SUCCESS) {
+                int r = tts.setLanguage(Locale.US);
+                ttsReady = r != TextToSpeech.LANG_MISSING_DATA && r != TextToSpeech.LANG_NOT_SUPPORTED;
+                tts.setOnUtteranceProgressListener(new UtteranceProgressListener() {
+                    public void onStart(String id) {}
+                    public void onDone(String id) { ttsDone(id); }
+                    @Override public void onError(String id) { ttsDone(id); }
+                    @Override public void onStop(String id, boolean interrupted) { ttsDone(id); }
+                });
+            }
+        });
 
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
             @Override
@@ -162,6 +180,7 @@ public class MainActivity extends ComponentActivity {
     @Override
     protected void onDestroy() {
         if (recognizer != null) recognizer.destroy();
+        if (tts != null) tts.shutdown();
         web.destroy();
         super.onDestroy();
     }
@@ -210,6 +229,25 @@ public class MainActivity extends ComponentActivity {
                 else micPermission.launch(Manifest.permission.RECORD_AUDIO);
             });
         }
+    }
+
+    // ---------- Device text-to-speech (personalised sentences) ----------
+    private void ttsDone(String id) {
+        final String js = "window.__ttsDone&&window.__ttsDone(" + org.json.JSONObject.quote(id) + ")";
+        runOnUiThread(() -> web.evaluateJavascript(js, null));
+    }
+
+    class TtsBridge {
+        @JavascriptInterface
+        public void speak(String text, String lang, float rate, String id) {
+            if (tts == null || !ttsReady) { ttsDone(id); return; }
+            tts.setSpeechRate(rate <= 0 ? 1f : rate);
+            Bundle p = new Bundle();
+            if (tts.speak(text, TextToSpeech.QUEUE_FLUSH, p, id) != TextToSpeech.SUCCESS) ttsDone(id);
+        }
+
+        @JavascriptInterface
+        public void stop() { if (tts != null) tts.stop(); }
     }
 
     // ---------- Share / copy / save files ----------
